@@ -1,1 +1,10 @@
-test
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Configuration](Configuration)
+- [Architecture](Architecture)
+- [API Reference](API-Reference)
+- [Schemas](Schemas)
+- [Events and Webhooks](Events-and-Webhooks)
+- [Operations](Operations)
+- [Development](Development)
+- [Repository Inventory](Repository-Inventory)
