@@ -1,8 +1,8 @@
 # Development
 
 > [!NOTE]
-> This page is generated from repository source files. Last generated: 2026-04-26T19:44:56.127Z.
-> Manual edits in the wiki may be overwritten by the next sync.
+> This documentation is rebuilt from the repository's source of truth: OpenAPI files, runtime code, package metadata, tests, and the wiki generator.
+> To make durable documentation changes, update the source files or `.github/scripts/generate-wiki.js`; direct wiki edits are replaced during the next sync.
 
 ## npm Scripts
 
@@ -17,6 +17,16 @@
 ## Tests
 
 The test files under `test` cover marketplace token and filter utilities, event payloads, featured content watcher behavior, item watcher behavior, title handling, and webhook target logic.
+
+| Test File | Cases | Coverage Area |
+| --- | --- | --- |
+| `test/eventPayload.test.js` | 1 | Event payload shaping |
+| `test/featuredContentWatcher.test.js` | 4 | Featured content watcher payload generation |
+| `test/itemWatcher.test.js` | 10 | Item watcher change classification |
+| `test/marketplaceFilters.test.js` | 7 | Advanced marketplace filter building |
+| `test/marketplaceTokens.test.js` | 6 | Marketplace entity token input handling |
+| `test/titles.test.js` | 2 | Title alias resolution and title data behavior |
+| `test/webhookTarget.test.js` | 9 | Webhook URL safety and target validation |
 
 ```bash
 npm test

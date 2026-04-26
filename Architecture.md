@@ -1,8 +1,8 @@
 # Architecture
 
 > [!NOTE]
-> This page is generated from repository source files. Last generated: 2026-04-26T19:44:56.127Z.
-> Manual edits in the wiki may be overwritten by the next sync.
+> This documentation is rebuilt from the repository's source of truth: OpenAPI files, runtime code, package metadata, tests, and the wiki generator.
+> To make durable documentation changes, update the source files or `.github/scripts/generate-wiki.js`; direct wiki edits are replaced during the next sync.
 
 ## Runtime Shape
 

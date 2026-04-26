@@ -1,8 +1,8 @@
 # Operations
 
 > [!NOTE]
-> This page is generated from repository source files. Last generated: 2026-04-26T19:44:56.127Z.
-> Manual edits in the wiki may be overwritten by the next sync.
+> This documentation is rebuilt from the repository's source of truth: OpenAPI files, runtime code, package metadata, tests, and the wiki generator.
+> To make durable documentation changes, update the source files or `.github/scripts/generate-wiki.js`; direct wiki edits are replaced during the next sync.
 
 ## Health
 
@@ -35,3 +35,10 @@ The service has route-level limiters for login, marketplace, player marketplace,
 The `Sync GitHub Wiki` workflow runs on source, OpenAPI, package, and documentation changes on `main`. It generates pages with `npm run wiki:generate` and pushes them to `Daniel-Ric/PlayFab-Catalog-Service-Bedrock.wiki`.
 
 Use `[skip wiki]` in a commit message to skip an automatic sync.
+
+## Operational Runbook
+
+- After changing route behavior, update the OpenAPI path file and run `npm run wiki:generate` locally.
+- After adding environment variables, ensure they are read through `process.env` so the configuration page can discover them.
+- After adding a new watcher or event type, document the event behavior in code and add or update tests.
+- Before production rollout, run tests and review generated wiki changes for accidental secret exposure.

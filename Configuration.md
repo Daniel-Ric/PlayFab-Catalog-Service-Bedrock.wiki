@@ -1,8 +1,8 @@
 # Configuration
 
 > [!NOTE]
-> This page is generated from repository source files. Last generated: 2026-04-26T19:44:56.127Z.
-> Manual edits in the wiki may be overwritten by the next sync.
+> This documentation is rebuilt from the repository's source of truth: OpenAPI files, runtime code, package metadata, tests, and the wiki generator.
+> To make durable documentation changes, update the source files or `.github/scripts/generate-wiki.js`; direct wiki edits are replaced during the next sync.
 
 Configuration is driven by environment variables. The table below is discovered from `src/**/*.js` references, so it stays aligned with the implementation.
 
@@ -106,6 +106,19 @@ Configuration is driven by environment variables. The table below is discovered 
 | `WEBHOOK_RETRY_BASE_MS` | `src/services/webhookDispatcher.js` |
 | `WEBHOOK_RETRY_MAX_MS` | `src/services/webhookDispatcher.js` |
 | `WEBHOOK_TIMEOUT_MS` | `src/controllers/webhookController.js`<br>`src/services/webhookDispatcher.js` |
+
+## Configuration Categories
+
+| Category | Variables | Names |
+| --- | --- | --- |
+| Caching and pagination | 16 | `ADV_SEARCH_TTL_MS`, `CREATOR_STATS_TTL_MS`, `DATA_CACHE_MAX`, `DATA_TTL_MS`, `DETAILS_TTL_MS`, `FEATURED_SERVERS_TTL_MS`, `ITEM_BY_ID_CACHE_TTL_MS`, `MC_CLIENT_VERSION_TTL_MS`, `MC_PERSONA_TTL_MS`, `MC_TOKEN_TTL_MS`, `RECOMMENDATIONS_TTL_MS`, `SALES_TTL_MS`, `SESSION_CACHE_MAX`, `SESSION_TTL_MS`, `SUMMARY_TTL_MS`, `UPSTREAM_RESPONSE_CACHE_TTL_MS` |
+| Minecraft service integration | 20 | `MC_APPLICATION_TYPE`, `MC_AUTH_BASE`, `MC_CLIENT_VERSION`, `MC_CLIENT_VERSION_URL`, `MC_DISCOVERY_BASE`, `MC_FEATURED_FILTER`, `MC_FEATURED_ORDER`, `MC_FEATURED_SCID`, `MC_FEATURED_SELECT`, `MC_FEATURED_TOP`, `MC_LANGUAGE`, `MC_LANGUAGE_CODE`, `MC_PERSONA_INVENTORY_VERSION`, `MC_PERSONA_LIST_VERSION`, `MC_PERSONA_PAGE`, `MC_PLATFORM`, `MC_REGION_CODE`, `MC_STORE_BASE`, `MC_STORE_PLATFORM`, `MC_TOKEN_TYPE` |
+| Other | 6 | `HTTP_MAX_SOCKETS`, `HTTPS_MAX_SOCKETS`, `RETRY_BUDGET`, `SSE_HEARTBEAT_MS`, `SWAGGER_SERVER_URL`, `UPSTREAM_TIMEOUT_MS` |
+| PlayFab and marketplace | 14 | `ADV_SEARCH_BATCH`, `ADV_SEARCH_MAX_BATCHES`, `DEFAULT_ALIAS`, `FETCH_CONCURRENCY`, `FX_USD_PER_EUR`, `MAX_FETCH_BATCHES`, `MAX_SEARCH_BATCHES`, `MULTILANG_ALL`, `MULTILANG_ENRICH_BATCH`, `MULTILANG_ENRICH_CONCURRENCY`, `OS`, `STORE_CONCURRENCY`, `STORE_MAX_FOR_PRICE_ENRICH`, `TITLE_ID` |
+| Rate limiting | 2 | `RATE_LIMIT_ENABLE`, `RATE_LIMIT_ENABLED` |
+| Runtime and security | 11 | `ADMIN_PASS`, `ADMIN_USER`, `CORS_ORIGINS`, `ENABLE_DOCS`, `JWT_SECRET`, `LOG_LEVEL`, `NODE_ENV`, `PORT`, `TRUST_PROXY`, `VALIDATE_REQUESTS`, `VALIDATE_RESPONSES` |
+| Watchers and events | 21 | `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |
+| Webhooks | 6 | `WEBHOOK_CONCURRENCY`, `WEBHOOK_MAX_RETRIES`, `WEBHOOK_QUEUE_MAX`, `WEBHOOK_RETRY_BASE_MS`, `WEBHOOK_RETRY_MAX_MS`, `WEBHOOK_TIMEOUT_MS` |
 
 ## Required Runtime Values
 

@@ -4,6 +4,8 @@
 - [Architecture](Architecture)
 - [API Reference](API-Reference)
 - [Schemas](Schemas)
+- [Security and Authentication](Security-and-Authentication)
+- [Runtime Data Flow](Runtime-Data-Flow)
 - [Events and Webhooks](Events-and-Webhooks)
 - [Operations](Operations)
 - [Development](Development)

@@ -1,10 +1,10 @@
 # PlayFab Catalog Service Bedrock Wiki
 
 > [!NOTE]
-> This page is generated from repository source files. Last generated: 2026-04-26T19:44:56.127Z.
-> Manual edits in the wiki may be overwritten by the next sync.
+> This documentation is rebuilt from the repository's source of truth: OpenAPI files, runtime code, package metadata, tests, and the wiki generator.
+> To make durable documentation changes, update the source files or `.github/scripts/generate-wiki.js`; direct wiki edits are replaced during the next sync.
 
-This wiki documents the PlayFab Catalog Service Bedrock repository in English. It is generated from the current source tree, OpenAPI specification, package metadata, tests, and runtime configuration references.
+This wiki documents the PlayFab Catalog Service Bedrock repository from the current source tree, OpenAPI specification, package metadata, tests, and runtime configuration references.
 
 ## Project Snapshot
 
@@ -22,12 +22,40 @@ This wiki documents the PlayFab Catalog Service Bedrock repository in English. I
 - [Getting Started](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Getting-Started) explains installation, local startup, authentication, and first requests.
 - [Configuration](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Configuration) lists runtime environment variables discovered in source code.
 - [Architecture](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Architecture) describes the application layers, request lifecycle, caching, watchers, and external integrations.
-- [API Reference](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/API-Reference) is generated from the OpenAPI path files.
+- [API Reference](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/API-Reference) is built from the OpenAPI path files.
 - [Schemas](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Schemas) summarizes OpenAPI component schemas.
+- [Security and Authentication](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Security-and-Authentication) documents bearer tokens, admin-only routes, CORS, validation, and webhook safety.
+- [Runtime Data Flow](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Runtime-Data-Flow) explains how requests, upstream calls, caches, events, SSE, and webhooks interact.
 - [Events and Webhooks](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Events-and-Webhooks) covers SSE, internal event flow, webhook registration, and delivery behavior.
 - [Operations](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Operations) covers deployment, security, rate limits, observability, and maintenance.
 - [Development](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Development) covers scripts, tests, and contribution workflow.
 - [Repository Inventory](https://github.com/Daniel-Ric/PlayFab-Catalog-Service-Bedrock/wiki/Repository-Inventory) lists the generated module inventory.
+
+## Repository Composition
+
+| Area | Directory | Files |
+| --- | --- | --- |
+| Routes | `src/routes` | 25 |
+| Controllers | `src/controllers` | 25 |
+| Services | `src/services` | 13 |
+| Middleware | `src/middleware` | 4 |
+| Utilities | `src/utils` | 14 |
+| OpenAPI path files | `src/docs/paths` | 27 |
+| OpenAPI schema files | `src/docs/schemas` | 16 |
+| Tests | `test` | 7 |
+
+## API Groups
+
+| Tag | Operations | Methods | Exposure |
+| --- | --- | --- | --- |
+| Admin | 6 | `DELETE`, `GET`, `PATCH`, `POST` | Protected |
+| Auth | 1 | `POST` | 1 public |
+| Creators | 1 | `GET` | Protected |
+| Events | 1 | `GET` | Protected |
+| Health | 1 | `GET` | Protected |
+| Marketplace | 21 | `GET`, `POST` | 1 public |
+| Session | 1 | `GET` | Protected |
+| Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
 ## Endpoint Overview
 
