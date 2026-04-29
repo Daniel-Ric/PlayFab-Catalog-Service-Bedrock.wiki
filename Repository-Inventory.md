@@ -11,6 +11,7 @@
 - `src/routes/health.js`
 - `src/routes/marketplace/all.js`
 - `src/routes/marketplace/compare.js`
+- `src/routes/marketplace/dateQuery.js`
 - `src/routes/marketplace/details.js`
 - `src/routes/marketplace/featured-persona.js`
 - `src/routes/marketplace/featured-servers.js`
