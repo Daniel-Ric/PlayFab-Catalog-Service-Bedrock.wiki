@@ -347,7 +347,7 @@ Search items by creator and keyword
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`creatorName` (query, required)<br>`keyword` (query, required)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
+| Parameters | `alias` (path, required)<br>`creatorName` (query, required)<br>`keyword` (query, required)<br>`contentType` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
