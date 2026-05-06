@@ -56,7 +56,7 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `dotenv` | `^17.2.3` |
 | `express` | `^5.1.0` |
 | `express-openapi-validator` | `^5.5.8` |
-| `express-rate-limit` | `^8.4.1` |
+| `express-rate-limit` | `^8.5.0` |
 | `express-validator` | `^7.2.1` |
 | `fast-json-stable-stringify` | `^2.1.0` |
 | `helmet` | `^8.1.0` |
@@ -66,6 +66,6 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `node-cache` | `^5.1.2` |
 | `prompts` | `^2.4.2` |
 | `swagger-ui-express` | `^5.0.1` |
-| `undici` | `^8.1.0` |
+| `undici` | `^8.2.0` |
 | `winston` | `^3.17.0` |
 | `yamljs` | `^0.3.0` |
