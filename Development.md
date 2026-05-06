@@ -47,7 +47,7 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | Dependency | Version |
 | --- | --- |
 | `async-mutex` | `^0.5.0` |
-| `axios` | `^1.15.2` |
+| `axios` | `^1.16.0` |
 | `body-parser` | `^2.2.0` |
 | `bottleneck` | `^2.19.5` |
 | `chalk` | `^5.5.0` |
@@ -62,7 +62,7 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `helmet` | `^8.1.0` |
 | `inquirer` | `^13.0.1` |
 | `jsonwebtoken` | `^9.0.2` |
-| `lru-cache` | `^11.2.2` |
+| `lru-cache` | `^11.3.6` |
 | `node-cache` | `^5.1.2` |
 | `prompts` | `^2.4.2` |
 | `swagger-ui-express` | `^5.0.1` |
