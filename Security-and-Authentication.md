@@ -33,7 +33,7 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by FriendlyId |
 | GET | `/marketplace/sales` | Marketplace | Bearer JWT | Get current sales |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Bearer JWT | Get current sales for a specific title |
-| GET | `/marketplace/search/{alias}` | Marketplace | Bearer JWT | Search items by creator and keyword |
+| GET | `/marketplace/search/{alias}` | Marketplace | Bearer JWT | Search items by keyword |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Bearer JWT | Advanced search |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Bearer JWT | Get a summary of items |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Bearer JWT | Get items by tag |

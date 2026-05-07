@@ -82,7 +82,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Resolve wrapper to real item by FriendlyId | BearerAuth |
 | GET | `/marketplace/sales` | Marketplace | Get current sales | BearerAuth |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Get current sales for a specific title | BearerAuth |
-| GET | `/marketplace/search/{alias}` | Marketplace | Search items by creator and keyword | BearerAuth |
+| GET | `/marketplace/search/{alias}` | Marketplace | Search items by keyword | BearerAuth |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Advanced search | BearerAuth |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Get a summary of items | BearerAuth |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Get items by tag | BearerAuth |

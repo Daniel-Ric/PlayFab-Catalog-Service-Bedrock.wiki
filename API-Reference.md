@@ -31,7 +31,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Resolve wrapper to real item by FriendlyId | BearerAuth |
 | GET | `/marketplace/sales` | Marketplace | Get current sales | BearerAuth |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Get current sales for a specific title | BearerAuth |
-| GET | `/marketplace/search/{alias}` | Marketplace | Search items by creator and keyword | BearerAuth |
+| GET | `/marketplace/search/{alias}` | Marketplace | Search items by keyword | BearerAuth |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Advanced search | BearerAuth |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Get a summary of items | BearerAuth |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Get items by tag | BearerAuth |
@@ -84,7 +84,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by FriendlyId |
 | GET | `/marketplace/sales` | Marketplace | Bearer JWT | Get current sales |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Bearer JWT | Get current sales for a specific title |
-| GET | `/marketplace/search/{alias}` | Marketplace | Bearer JWT | Search items by creator and keyword |
+| GET | `/marketplace/search/{alias}` | Marketplace | Bearer JWT | Search items by keyword |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Bearer JWT | Advanced search |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Bearer JWT | Get a summary of items |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Bearer JWT | Get items by tag |
@@ -342,12 +342,12 @@ Get current sales for a specific title
 
 ### GET /marketplace/search/{alias}
 
-Search items by creator and keyword
+Search items by keyword
 
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`creatorName` (query, required)<br>`keyword` (query, required)<br>`contentType` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`keyword` (query, required)<br>`contentType` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
