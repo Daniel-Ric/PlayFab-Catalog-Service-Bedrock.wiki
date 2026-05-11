@@ -35,14 +35,14 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 
 | Area | Directory | Files |
 | --- | --- | --- |
-| Routes | `src/routes` | 26 |
-| Controllers | `src/controllers` | 25 |
-| Services | `src/services` | 13 |
+| Routes | `src/routes` | 27 |
+| Controllers | `src/controllers` | 26 |
+| Services | `src/services` | 16 |
 | Middleware | `src/middleware` | 4 |
-| Utilities | `src/utils` | 14 |
-| OpenAPI path files | `src/docs/paths` | 27 |
+| Utilities | `src/utils` | 15 |
+| OpenAPI path files | `src/docs/paths` | 28 |
 | OpenAPI schema files | `src/docs/schemas` | 16 |
-| Tests | `test` | 7 |
+| Tests | `test` | 9 |
 
 ## API Groups
 
@@ -53,7 +53,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 1 | `GET` | Protected |
-| Marketplace | 21 | `GET`, `POST` | 1 public |
+| Marketplace | 23 | `GET`, `POST` | 1 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -74,9 +74,11 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/free/{alias}` | Marketplace | Get free items | BearerAuth |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Get item by friendly id | BearerAuth |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Get latest marketplace items | BearerAuth |
+| GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Get Marketplace Pass items | BearerAuth |
 | GET | `/marketplace/mc-token` | Marketplace | Get MC token | Public |
 | POST | `/marketplace/player/search/{alias}` | Marketplace | Search the player marketplace with entity tokens | BearerAuth |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Get popular items | BearerAuth |
+| GET | `/marketplace/realms-plus/{alias}` | Marketplace | Get Realms Plus items | BearerAuth |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Get recommended items | BearerAuth |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Resolve wrapper to real item by itemId | BearerAuth |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Resolve wrapper to real item by FriendlyId | BearerAuth |

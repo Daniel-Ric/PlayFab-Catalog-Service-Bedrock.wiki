@@ -22,7 +22,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `CREATORNAME_MODE` | `src/services/creatorRegistryService.js` |
 | `DATA_CACHE_MAX` | `src/config/cache.js` |
 | `DATA_TTL_MS` | `src/config/cache.js` |
-| `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `DETAILS_TTL_MS` | `src/controllers/marketplace/detailsController.js` |
 | `ENABLE_CREATOR_PARTNER_WATCHER` | `src/index.js` |
 | `ENABLE_DOCS` | `src/index.js` |
@@ -30,9 +30,10 @@ Configuration is driven by environment variables. The table below is discovered 
 | `ENABLE_ITEM_WATCHER` | `src/index.js` |
 | `ENABLE_PRICE_WATCHER` | `src/index.js` |
 | `ENABLE_SALES_WATCHER` | `src/index.js` |
+| `ENABLE_SUBSCRIPTION_WATCHER` | `src/index.js` |
 | `ENABLE_TRENDING_WATCHER` | `src/index.js` |
 | `FEATURED_CONTENT_WATCH_INTERVAL_MS` | `src/services/featuredContentWatcher.js` |
-| `FEATURED_PRIMARY_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `FEATURED_PRIMARY_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `FEATURED_SERVERS_TTL_MS` | `src/controllers/marketplace/featuredServersController.js` |
 | `FETCH_CONCURRENCY` | `src/services/marketplaceService.js` |
 | `FX_USD_PER_EUR` | `src/services/marketplaceService.js` |
@@ -93,6 +94,8 @@ Configuration is driven by environment variables. The table below is discovered 
 | `SSE_HEARTBEAT_MS` | `src/services/sseHub.js` |
 | `STORE_CONCURRENCY` | `src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js` |
 | `STORE_MAX_FOR_PRICE_ENRICH` | `src/services/marketplaceService.js` |
+| `SUBSCRIPTION_WATCH_INTERVAL_MS` | `src/services/subscriptionWatcher.js` |
+| `SUBSCRIPTION_WATCH_STATE_FILE` | `src/services/subscriptionWatcher.js` |
 | `SUMMARY_TTL_MS` | `src/controllers/marketplace/summaryController.js` |
 | `SWAGGER_SERVER_URL` | `src/config/swagger.js` |
 | `TITLE_ID` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
@@ -123,7 +126,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | PlayFab and marketplace | 14 | `ADV_SEARCH_BATCH`, `ADV_SEARCH_MAX_BATCHES`, `DEFAULT_ALIAS`, `FETCH_CONCURRENCY`, `FX_USD_PER_EUR`, `MAX_FETCH_BATCHES`, `MAX_SEARCH_BATCHES`, `MULTILANG_ALL`, `MULTILANG_ENRICH_BATCH`, `MULTILANG_ENRICH_CONCURRENCY`, `OS`, `STORE_CONCURRENCY`, `STORE_MAX_FOR_PRICE_ENRICH`, `TITLE_ID` |
 | Rate limiting | 2 | `RATE_LIMIT_ENABLE`, `RATE_LIMIT_ENABLED` |
 | Runtime and security | 11 | `ADMIN_PASS`, `ADMIN_USER`, `CORS_ORIGINS`, `ENABLE_DOCS`, `JWT_SECRET`, `LOG_LEVEL`, `NODE_ENV`, `PORT`, `TRUST_PROXY`, `VALIDATE_REQUESTS`, `VALIDATE_RESPONSES` |
-| Watchers and events | 25 | `CREATOR_PARTNER_WATCH_INTERVAL_MS`, `ENABLE_CREATOR_PARTNER_WATCHER`, `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_CREATED_LOOKBACK_MS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `ITEM_WATCH_STATE_FILE`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |
+| Watchers and events | 28 | `CREATOR_PARTNER_WATCH_INTERVAL_MS`, `ENABLE_CREATOR_PARTNER_WATCHER`, `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_SUBSCRIPTION_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_CREATED_LOOKBACK_MS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `ITEM_WATCH_STATE_FILE`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `SUBSCRIPTION_WATCH_INTERVAL_MS`, `SUBSCRIPTION_WATCH_STATE_FILE`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |
 | Webhooks | 6 | `WEBHOOK_CONCURRENCY`, `WEBHOOK_MAX_RETRIES`, `WEBHOOK_QUEUE_MAX`, `WEBHOOK_RETRY_BASE_MS`, `WEBHOOK_RETRY_MAX_MS`, `WEBHOOK_TIMEOUT_MS` |
 
 ## Required Runtime Values

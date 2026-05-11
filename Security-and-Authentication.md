@@ -25,9 +25,11 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
+| GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
 | GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |
 | POST | `/marketplace/player/search/{alias}` | Marketplace | Bearer JWT | Search the player marketplace with entity tokens |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Bearer JWT | Get popular items |
+| GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by itemId |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by FriendlyId |

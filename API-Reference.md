@@ -23,9 +23,11 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/free/{alias}` | Marketplace | Get free items | BearerAuth |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Get item by friendly id | BearerAuth |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Get latest marketplace items | BearerAuth |
+| GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Get Marketplace Pass items | BearerAuth |
 | GET | `/marketplace/mc-token` | Marketplace | Get MC token | Public |
 | POST | `/marketplace/player/search/{alias}` | Marketplace | Search the player marketplace with entity tokens | BearerAuth |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Get popular items | BearerAuth |
+| GET | `/marketplace/realms-plus/{alias}` | Marketplace | Get Realms Plus items | BearerAuth |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Get recommended items | BearerAuth |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Resolve wrapper to real item by itemId | BearerAuth |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Resolve wrapper to real item by FriendlyId | BearerAuth |
@@ -55,7 +57,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 1 | `GET` | Protected |
-| Marketplace | 21 | `GET`, `POST` | 1 public |
+| Marketplace | 23 | `GET`, `POST` | 1 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -76,9 +78,11 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
+| GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
 | GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |
 | POST | `/marketplace/player/search/{alias}` | Marketplace | Bearer JWT | Search the player marketplace with entity tokens |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Bearer JWT | Get popular items |
+| GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by itemId |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by FriendlyId |
@@ -252,6 +256,17 @@ Get latest marketplace items
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
+### GET /marketplace/marketplace-pass/{alias}
+
+Get Marketplace Pass items
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
+| Request body | - |
+| Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
+
 ### GET /marketplace/mc-token
 
 Get MC token
@@ -282,6 +297,17 @@ Get popular items
 | --- | --- |
 | Authentication | Bearer JWT |
 | Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Request body | - |
+| Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
+
+### GET /marketplace/realms-plus/{alias}
+
+Get Realms Plus items
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 

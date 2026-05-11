@@ -27,6 +27,7 @@
 - `src/routes/marketplace/search-advanced.js`
 - `src/routes/marketplace/search.js`
 - `src/routes/marketplace/stats.js`
+- `src/routes/marketplace/subscriptions.js`
 - `src/routes/marketplace/summary.js`
 - `src/routes/marketplace/tag.js`
 - `src/routes/session.js`
@@ -55,6 +56,7 @@
 - `src/controllers/marketplace/searchAdvancedController.js`
 - `src/controllers/marketplace/searchController.js`
 - `src/controllers/marketplace/statsController.js`
+- `src/controllers/marketplace/subscriptionsController.js`
 - `src/controllers/marketplace/summaryController.js`
 - `src/controllers/marketplace/tagController.js`
 - `src/controllers/sessionController.js`
@@ -75,6 +77,7 @@
 - `src/services/priceWatcher.js`
 - `src/services/salesWatcher.js`
 - `src/services/sseHub.js`
+- `src/services/subscriptionWatcher.js`
 - `src/services/trendingWatcher.js`
 - `src/services/webhookDispatcher.js`
 - `src/services/webhookService.js`
@@ -95,6 +98,7 @@
 - `src/utils/filter.js`
 - `src/utils/hash.js`
 - `src/utils/marketplaceFilters.js`
+- `src/utils/marketplaceSubscriptions.js`
 - `src/utils/marketplaceTokens.js`
 - `src/utils/pagination.js`
 - `src/utils/playfab.js`
@@ -136,6 +140,7 @@
 - `src/docs/paths/marketplace.sales.yaml`
 - `src/docs/paths/marketplace.search.yaml`
 - `src/docs/paths/marketplace.stats.yaml`
+- `src/docs/paths/marketplace.subscriptions.yaml`
 - `src/docs/paths/marketplace.summary.yaml`
 - `src/docs/paths/marketplace.tag.yaml`
 - `src/docs/paths/session.yml`
@@ -169,5 +174,6 @@
 - `test/itemWatcher.test.js`
 - `test/marketplaceFilters.test.js`
 - `test/marketplaceTokens.test.js`
+- `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
 - `test/webhookTarget.test.js`
