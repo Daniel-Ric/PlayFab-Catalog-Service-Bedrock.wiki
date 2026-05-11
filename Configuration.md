@@ -16,11 +16,15 @@ Configuration is driven by environment variables. The table below is discovered 
 | `ADV_SEARCH_MAX_BATCHES` | `src/services/advancedSearchService.js` |
 | `ADV_SEARCH_TTL_MS` | `src/controllers/marketplace/searchAdvancedController.js` |
 | `CORS_ORIGINS` | `src/utils/corsOrigins.js` |
+| `CREATOR_PARTNER_WATCH_INTERVAL_MS` | `src/services/creatorPartnerWatcher.js` |
+| `CREATOR_REGISTRY_CONFIG_URL` | `src/services/creatorRegistryService.js` |
 | `CREATOR_STATS_TTL_MS` | `src/controllers/marketplace/statsController.js` |
+| `CREATORNAME_MODE` | `src/services/creatorRegistryService.js` |
 | `DATA_CACHE_MAX` | `src/config/cache.js` |
 | `DATA_TTL_MS` | `src/config/cache.js` |
-| `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `DETAILS_TTL_MS` | `src/controllers/marketplace/detailsController.js` |
+| `ENABLE_CREATOR_PARTNER_WATCHER` | `src/index.js` |
 | `ENABLE_DOCS` | `src/index.js` |
 | `ENABLE_FEATURED_CONTENT_WATCHER` | `src/index.js` |
 | `ENABLE_ITEM_WATCHER` | `src/index.js` |
@@ -28,12 +32,12 @@ Configuration is driven by environment variables. The table below is discovered 
 | `ENABLE_SALES_WATCHER` | `src/index.js` |
 | `ENABLE_TRENDING_WATCHER` | `src/index.js` |
 | `FEATURED_CONTENT_WATCH_INTERVAL_MS` | `src/services/featuredContentWatcher.js` |
-| `FEATURED_PRIMARY_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `FEATURED_PRIMARY_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `FEATURED_SERVERS_TTL_MS` | `src/controllers/marketplace/featuredServersController.js` |
 | `FETCH_CONCURRENCY` | `src/services/marketplaceService.js` |
 | `FX_USD_PER_EUR` | `src/services/marketplaceService.js` |
-| `HTTP_MAX_SOCKETS` | `src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/utils/playfab.js` |
-| `HTTPS_MAX_SOCKETS` | `src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/utils/playfab.js` |
+| `HTTP_MAX_SOCKETS` | `src/services/creatorRegistryService.js`<br>`src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/utils/playfab.js` |
+| `HTTPS_MAX_SOCKETS` | `src/services/creatorRegistryService.js`<br>`src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/utils/playfab.js` |
 | `ITEM_BY_ID_CACHE_TTL_MS` | `src/utils/playfab.js` |
 | `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST` | `src/services/itemWatcher.js` |
 | `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS` | `src/services/itemWatcher.js` |
@@ -91,7 +95,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `STORE_MAX_FOR_PRICE_ENRICH` | `src/services/marketplaceService.js` |
 | `SUMMARY_TTL_MS` | `src/controllers/marketplace/summaryController.js` |
 | `SWAGGER_SERVER_URL` | `src/config/swagger.js` |
-| `TITLE_ID` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `TITLE_ID` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `TRENDING_INTERVAL_MS` | `src/services/trendingWatcher.js` |
 | `TRENDING_PAGE_TOP` | `src/services/trendingWatcher.js` |
 | `TRENDING_PAGES` | `src/services/trendingWatcher.js` |
@@ -99,7 +103,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `TRENDING_WINDOW_HOURS` | `src/services/trendingWatcher.js` |
 | `TRUST_PROXY` | `src/controllers/healthController.js`<br>`src/index.js` |
 | `UPSTREAM_RESPONSE_CACHE_TTL_MS` | `src/utils/playfab.js` |
-| `UPSTREAM_TIMEOUT_MS` | `src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/utils/playfab.js` |
+| `UPSTREAM_TIMEOUT_MS` | `src/services/creatorRegistryService.js`<br>`src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/utils/playfab.js` |
 | `VALIDATE_REQUESTS` | `src/index.js` |
 | `VALIDATE_RESPONSES` | `src/index.js` |
 | `WEBHOOK_CONCURRENCY` | `src/services/webhookDispatcher.js` |
@@ -115,11 +119,11 @@ Configuration is driven by environment variables. The table below is discovered 
 | --- | --- | --- |
 | Caching and pagination | 16 | `ADV_SEARCH_TTL_MS`, `CREATOR_STATS_TTL_MS`, `DATA_CACHE_MAX`, `DATA_TTL_MS`, `DETAILS_TTL_MS`, `FEATURED_SERVERS_TTL_MS`, `ITEM_BY_ID_CACHE_TTL_MS`, `MC_CLIENT_VERSION_TTL_MS`, `MC_PERSONA_TTL_MS`, `MC_TOKEN_TTL_MS`, `RECOMMENDATIONS_TTL_MS`, `SALES_TTL_MS`, `SESSION_CACHE_MAX`, `SESSION_TTL_MS`, `SUMMARY_TTL_MS`, `UPSTREAM_RESPONSE_CACHE_TTL_MS` |
 | Minecraft service integration | 20 | `MC_APPLICATION_TYPE`, `MC_AUTH_BASE`, `MC_CLIENT_VERSION`, `MC_CLIENT_VERSION_URL`, `MC_DISCOVERY_BASE`, `MC_FEATURED_FILTER`, `MC_FEATURED_ORDER`, `MC_FEATURED_SCID`, `MC_FEATURED_SELECT`, `MC_FEATURED_TOP`, `MC_LANGUAGE`, `MC_LANGUAGE_CODE`, `MC_PERSONA_INVENTORY_VERSION`, `MC_PERSONA_LIST_VERSION`, `MC_PERSONA_PAGE`, `MC_PLATFORM`, `MC_REGION_CODE`, `MC_STORE_BASE`, `MC_STORE_PLATFORM`, `MC_TOKEN_TYPE` |
-| Other | 6 | `HTTP_MAX_SOCKETS`, `HTTPS_MAX_SOCKETS`, `RETRY_BUDGET`, `SSE_HEARTBEAT_MS`, `SWAGGER_SERVER_URL`, `UPSTREAM_TIMEOUT_MS` |
+| Other | 8 | `CREATOR_REGISTRY_CONFIG_URL`, `CREATORNAME_MODE`, `HTTP_MAX_SOCKETS`, `HTTPS_MAX_SOCKETS`, `RETRY_BUDGET`, `SSE_HEARTBEAT_MS`, `SWAGGER_SERVER_URL`, `UPSTREAM_TIMEOUT_MS` |
 | PlayFab and marketplace | 14 | `ADV_SEARCH_BATCH`, `ADV_SEARCH_MAX_BATCHES`, `DEFAULT_ALIAS`, `FETCH_CONCURRENCY`, `FX_USD_PER_EUR`, `MAX_FETCH_BATCHES`, `MAX_SEARCH_BATCHES`, `MULTILANG_ALL`, `MULTILANG_ENRICH_BATCH`, `MULTILANG_ENRICH_CONCURRENCY`, `OS`, `STORE_CONCURRENCY`, `STORE_MAX_FOR_PRICE_ENRICH`, `TITLE_ID` |
 | Rate limiting | 2 | `RATE_LIMIT_ENABLE`, `RATE_LIMIT_ENABLED` |
 | Runtime and security | 11 | `ADMIN_PASS`, `ADMIN_USER`, `CORS_ORIGINS`, `ENABLE_DOCS`, `JWT_SECRET`, `LOG_LEVEL`, `NODE_ENV`, `PORT`, `TRUST_PROXY`, `VALIDATE_REQUESTS`, `VALIDATE_RESPONSES` |
-| Watchers and events | 23 | `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_CREATED_LOOKBACK_MS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `ITEM_WATCH_STATE_FILE`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |
+| Watchers and events | 25 | `CREATOR_PARTNER_WATCH_INTERVAL_MS`, `ENABLE_CREATOR_PARTNER_WATCHER`, `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_CREATED_LOOKBACK_MS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `ITEM_WATCH_STATE_FILE`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |
 | Webhooks | 6 | `WEBHOOK_CONCURRENCY`, `WEBHOOK_MAX_RETRIES`, `WEBHOOK_QUEUE_MAX`, `WEBHOOK_RETRY_BASE_MS`, `WEBHOOK_RETRY_MAX_MS`, `WEBHOOK_TIMEOUT_MS` |
 
 ## Required Runtime Values

@@ -64,6 +64,8 @@
 ### Services
 
 - `src/services/advancedSearchService.js`
+- `src/services/creatorPartnerWatcher.js`
+- `src/services/creatorRegistryService.js`
 - `src/services/eventBus.js`
 - `src/services/featuredContentWatcher.js`
 - `src/services/featuredPersonaService.js`
@@ -161,6 +163,7 @@
 
 ### Tests
 
+- `test/creatorRegistryService.test.js`
 - `test/eventPayload.test.js`
 - `test/featuredContentWatcher.test.js`
 - `test/itemWatcher.test.js`
