@@ -169,6 +169,7 @@
 ### Tests
 
 - `test/creatorRegistryService.test.js`
+- `test/etag.test.js`
 - `test/eventPayload.test.js`
 - `test/featuredContentWatcher.test.js`
 - `test/itemWatcher.test.js`

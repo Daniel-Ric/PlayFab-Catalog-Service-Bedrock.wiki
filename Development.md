@@ -21,10 +21,11 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | Test File | Cases | Coverage Area |
 | --- | --- | --- |
 | `test/creatorRegistryService.test.js` | 4 | Project behavior |
+| `test/etag.test.js` | 2 | Project behavior |
 | `test/eventPayload.test.js` | 2 | Event payload shaping |
 | `test/featuredContentWatcher.test.js` | 6 | Featured content watcher payload generation |
 | `test/itemWatcher.test.js` | 18 | Item watcher change classification |
-| `test/marketplaceFilters.test.js` | 15 | Advanced marketplace filter building |
+| `test/marketplaceFilters.test.js` | 19 | Advanced marketplace filter building |
 | `test/marketplaceTokens.test.js` | 6 | Marketplace entity token input handling |
 | `test/subscriptionWatcher.test.js` | 6 | Project behavior |
 | `test/titles.test.js` | 2 | Title alias resolution and title data behavior |

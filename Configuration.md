@@ -32,6 +32,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `ENABLE_SALES_WATCHER` | `src/index.js` |
 | `ENABLE_SUBSCRIPTION_WATCHER` | `src/index.js` |
 | `ENABLE_TRENDING_WATCHER` | `src/index.js` |
+| `ETAG_STREAM_ARRAY_MIN_ITEMS` | `src/middleware/etag.js` |
 | `FEATURED_CONTENT_WATCH_INTERVAL_MS` | `src/services/featuredContentWatcher.js` |
 | `FEATURED_PRIMARY_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `FEATURED_SERVERS_TTL_MS` | `src/controllers/marketplace/featuredServersController.js` |
@@ -50,6 +51,8 @@ Configuration is driven by environment variables. The table below is discovered 
 | `ITEM_WATCH_STATE_FILE` | `src/services/itemWatcher.js` |
 | `JWT_SECRET` | `src/controllers/healthController.js`<br>`src/index.js` |
 | `LOG_LEVEL` | `src/config/logger.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
+| `MARKETPLACE_ALL_DATE_RANGE_CHUNK_DAYS` | `src/services/marketplaceService.js` |
+| `MARKETPLACE_ALL_DATE_RANGE_MAX_CHUNKS` | `src/services/marketplaceService.js` |
 | `MAX_FETCH_BATCHES` | `src/services/marketplaceService.js`<br>`src/utils/playfab.js` |
 | `MAX_SEARCH_BATCHES` | `src/services/marketplaceService.js` |
 | `MC_APPLICATION_TYPE` | `src/services/featuredServersService.js` |
@@ -122,7 +125,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | --- | --- | --- |
 | Caching and pagination | 16 | `ADV_SEARCH_TTL_MS`, `CREATOR_STATS_TTL_MS`, `DATA_CACHE_MAX`, `DATA_TTL_MS`, `DETAILS_TTL_MS`, `FEATURED_SERVERS_TTL_MS`, `ITEM_BY_ID_CACHE_TTL_MS`, `MC_CLIENT_VERSION_TTL_MS`, `MC_PERSONA_TTL_MS`, `MC_TOKEN_TTL_MS`, `RECOMMENDATIONS_TTL_MS`, `SALES_TTL_MS`, `SESSION_CACHE_MAX`, `SESSION_TTL_MS`, `SUMMARY_TTL_MS`, `UPSTREAM_RESPONSE_CACHE_TTL_MS` |
 | Minecraft service integration | 20 | `MC_APPLICATION_TYPE`, `MC_AUTH_BASE`, `MC_CLIENT_VERSION`, `MC_CLIENT_VERSION_URL`, `MC_DISCOVERY_BASE`, `MC_FEATURED_FILTER`, `MC_FEATURED_ORDER`, `MC_FEATURED_SCID`, `MC_FEATURED_SELECT`, `MC_FEATURED_TOP`, `MC_LANGUAGE`, `MC_LANGUAGE_CODE`, `MC_PERSONA_INVENTORY_VERSION`, `MC_PERSONA_LIST_VERSION`, `MC_PERSONA_PAGE`, `MC_PLATFORM`, `MC_REGION_CODE`, `MC_STORE_BASE`, `MC_STORE_PLATFORM`, `MC_TOKEN_TYPE` |
-| Other | 8 | `CREATOR_REGISTRY_CONFIG_URL`, `CREATORNAME_MODE`, `HTTP_MAX_SOCKETS`, `HTTPS_MAX_SOCKETS`, `RETRY_BUDGET`, `SSE_HEARTBEAT_MS`, `SWAGGER_SERVER_URL`, `UPSTREAM_TIMEOUT_MS` |
+| Other | 11 | `CREATOR_REGISTRY_CONFIG_URL`, `CREATORNAME_MODE`, `ETAG_STREAM_ARRAY_MIN_ITEMS`, `HTTP_MAX_SOCKETS`, `HTTPS_MAX_SOCKETS`, `MARKETPLACE_ALL_DATE_RANGE_CHUNK_DAYS`, `MARKETPLACE_ALL_DATE_RANGE_MAX_CHUNKS`, `RETRY_BUDGET`, `SSE_HEARTBEAT_MS`, `SWAGGER_SERVER_URL`, `UPSTREAM_TIMEOUT_MS` |
 | PlayFab and marketplace | 14 | `ADV_SEARCH_BATCH`, `ADV_SEARCH_MAX_BATCHES`, `DEFAULT_ALIAS`, `FETCH_CONCURRENCY`, `FX_USD_PER_EUR`, `MAX_FETCH_BATCHES`, `MAX_SEARCH_BATCHES`, `MULTILANG_ALL`, `MULTILANG_ENRICH_BATCH`, `MULTILANG_ENRICH_CONCURRENCY`, `OS`, `STORE_CONCURRENCY`, `STORE_MAX_FOR_PRICE_ENRICH`, `TITLE_ID` |
 | Rate limiting | 2 | `RATE_LIMIT_ENABLE`, `RATE_LIMIT_ENABLED` |
 | Runtime and security | 11 | `ADMIN_PASS`, `ADMIN_USER`, `CORS_ORIGINS`, `ENABLE_DOCS`, `JWT_SECRET`, `LOG_LEVEL`, `NODE_ENV`, `PORT`, `TRUST_PROXY`, `VALIDATE_REQUESTS`, `VALIDATE_RESPONSES` |
