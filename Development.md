@@ -59,11 +59,11 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `dotenv` | `^17.2.3` |
 | `express` | `^5.1.0` |
 | `express-openapi-validator` | `^5.5.8` |
-| `express-rate-limit` | `^8.5.0` |
+| `express-rate-limit` | `^8.5.1` |
 | `express-validator` | `^7.2.1` |
 | `fast-json-stable-stringify` | `^2.1.0` |
 | `helmet` | `^8.1.0` |
-| `inquirer` | `^13.0.1` |
+| `inquirer` | `^13.4.3` |
 | `jsonwebtoken` | `^9.0.2` |
 | `lru-cache` | `^11.3.6` |
 | `node-cache` | `^5.1.2` |
