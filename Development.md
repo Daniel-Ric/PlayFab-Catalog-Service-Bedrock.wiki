@@ -8,6 +8,7 @@
 
 | Command | Runs |
 | --- | --- |
+| `npm run bridge:token` | `node src/scripts/generate-bridge-token.js` |
 | `npm run dev` | `nodemon src/index.js` |
 | `npm run setup` | `node src/scripts/setup.js` |
 | `npm run start` | `node src/index.js` |
@@ -20,6 +21,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 
 | Test File | Cases | Coverage Area |
 | --- | --- | --- |
+| `test/catalogBridge.test.js` | 8 | Project behavior |
 | `test/creatorRegistryService.test.js` | 4 | Project behavior |
 | `test/etag.test.js` | 2 | Project behavior |
 | `test/eventPayload.test.js` | 2 | Event payload shaping |

@@ -15,11 +15,21 @@ Configuration is driven by environment variables. The table below is discovered 
 | `ADV_SEARCH_BATCH` | `src/services/advancedSearchService.js` |
 | `ADV_SEARCH_MAX_BATCHES` | `src/services/advancedSearchService.js` |
 | `ADV_SEARCH_TTL_MS` | `src/controllers/marketplace/searchAdvancedController.js` |
+| `CATALOG_ACCESS_TOKEN` | `src/config/catalogBridge.js` |
+| `CATALOG_API_ORIGIN` | `src/config/catalogBridge.js` |
+| `CATALOG_BEARER_TOKEN` | `src/config/catalogBridge.js` |
+| `CATALOG_BRIDGE_COOKIE_SAMESITE` | `src/config/catalogBridge.js` |
+| `CATALOG_BRIDGE_TOKEN_EXPIRES_IN` | `src/scripts/generate-bridge-token.js` |
+| `CATALOG_BRIDGE_TOKEN_ROLE` | `src/scripts/generate-bridge-token.js` |
+| `CATALOG_BRIDGE_TOKEN_SUB` | `src/scripts/generate-bridge-token.js` |
+| `CATALOG_UPSTREAM_ORIGIN` | `src/config/catalogBridge.js` |
+| `COOKIE_SAMESITE` | `src/config/catalogBridge.js` |
 | `CORS_ORIGINS` | `src/utils/corsOrigins.js` |
 | `CREATOR_PARTNER_WATCH_INTERVAL_MS` | `src/services/creatorPartnerWatcher.js` |
 | `CREATOR_REGISTRY_CONFIG_URL` | `src/services/creatorRegistryService.js` |
 | `CREATOR_STATS_TTL_MS` | `src/controllers/marketplace/statsController.js` |
 | `CREATORNAME_MODE` | `src/services/creatorRegistryService.js` |
+| `CSRF_COOKIE_NAME` | `src/config/catalogBridge.js` |
 | `DATA_CACHE_MAX` | `src/config/cache.js` |
 | `DATA_TTL_MS` | `src/config/cache.js` |
 | `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
@@ -49,7 +59,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `ITEM_WATCH_MAX_ITEMS` | `src/services/itemWatcher.js` |
 | `ITEM_WATCH_OVERLAP_MS` | `src/services/itemWatcher.js` |
 | `ITEM_WATCH_STATE_FILE` | `src/services/itemWatcher.js` |
-| `JWT_SECRET` | `src/controllers/healthController.js`<br>`src/index.js` |
+| `JWT_SECRET` | `src/controllers/healthController.js`<br>`src/index.js`<br>`src/scripts/generate-bridge-token.js` |
 | `LOG_LEVEL` | `src/config/logger.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
 | `MARKETPLACE_ALL_DATE_RANGE_CHUNK_DAYS` | `src/services/marketplaceService.js` |
 | `MARKETPLACE_ALL_DATE_RANGE_MAX_CHUNKS` | `src/services/marketplaceService.js` |
@@ -81,8 +91,9 @@ Configuration is driven by environment variables. The table below is discovered 
 | `MULTILANG_ALL` | `src/services/marketplaceService.js` |
 | `MULTILANG_ENRICH_BATCH` | `src/services/marketplaceService.js` |
 | `MULTILANG_ENRICH_CONCURRENCY` | `src/services/marketplaceService.js` |
-| `NODE_ENV` | `src/controllers/healthController.js`<br>`src/index.js` |
+| `NODE_ENV` | `src/config/catalogBridge.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
 | `OS` | `src/controllers/healthController.js`<br>`src/controllers/sessionController.js`<br>`src/services/advancedSearchService.js`<br>`src/services/featuredServersService.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `PLAYFAB_CATALOG_BEARER_TOKEN` | `src/config/catalogBridge.js` |
 | `PORT` | `src/config/swagger.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
 | `PRICE_WATCH_INTERVAL_MS` | `src/services/priceWatcher.js` |
 | `PRICE_WATCH_MAX_STORES` | `src/services/priceWatcher.js` |
@@ -93,6 +104,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `SALES_TTL_MS` | `src/controllers/marketplace/salesController.js` |
 | `SALES_WATCH_INTERVAL_MS` | `src/services/salesWatcher.js` |
 | `SESSION_CACHE_MAX` | `src/config/cache.js` |
+| `SESSION_COOKIE_NAME` | `src/config/catalogBridge.js` |
 | `SESSION_TTL_MS` | `src/config/cache.js` |
 | `SSE_HEARTBEAT_MS` | `src/services/sseHub.js` |
 | `STORE_CONCURRENCY` | `src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js` |
@@ -123,10 +135,10 @@ Configuration is driven by environment variables. The table below is discovered 
 
 | Category | Variables | Names |
 | --- | --- | --- |
-| Caching and pagination | 16 | `ADV_SEARCH_TTL_MS`, `CREATOR_STATS_TTL_MS`, `DATA_CACHE_MAX`, `DATA_TTL_MS`, `DETAILS_TTL_MS`, `FEATURED_SERVERS_TTL_MS`, `ITEM_BY_ID_CACHE_TTL_MS`, `MC_CLIENT_VERSION_TTL_MS`, `MC_PERSONA_TTL_MS`, `MC_TOKEN_TTL_MS`, `RECOMMENDATIONS_TTL_MS`, `SALES_TTL_MS`, `SESSION_CACHE_MAX`, `SESSION_TTL_MS`, `SUMMARY_TTL_MS`, `UPSTREAM_RESPONSE_CACHE_TTL_MS` |
+| Caching and pagination | 17 | `ADV_SEARCH_TTL_MS`, `CREATOR_STATS_TTL_MS`, `DATA_CACHE_MAX`, `DATA_TTL_MS`, `DETAILS_TTL_MS`, `FEATURED_SERVERS_TTL_MS`, `ITEM_BY_ID_CACHE_TTL_MS`, `MC_CLIENT_VERSION_TTL_MS`, `MC_PERSONA_TTL_MS`, `MC_TOKEN_TTL_MS`, `RECOMMENDATIONS_TTL_MS`, `SALES_TTL_MS`, `SESSION_CACHE_MAX`, `SESSION_COOKIE_NAME`, `SESSION_TTL_MS`, `SUMMARY_TTL_MS`, `UPSTREAM_RESPONSE_CACHE_TTL_MS` |
 | Minecraft service integration | 20 | `MC_APPLICATION_TYPE`, `MC_AUTH_BASE`, `MC_CLIENT_VERSION`, `MC_CLIENT_VERSION_URL`, `MC_DISCOVERY_BASE`, `MC_FEATURED_FILTER`, `MC_FEATURED_ORDER`, `MC_FEATURED_SCID`, `MC_FEATURED_SELECT`, `MC_FEATURED_TOP`, `MC_LANGUAGE`, `MC_LANGUAGE_CODE`, `MC_PERSONA_INVENTORY_VERSION`, `MC_PERSONA_LIST_VERSION`, `MC_PERSONA_PAGE`, `MC_PLATFORM`, `MC_REGION_CODE`, `MC_STORE_BASE`, `MC_STORE_PLATFORM`, `MC_TOKEN_TYPE` |
-| Other | 11 | `CREATOR_REGISTRY_CONFIG_URL`, `CREATORNAME_MODE`, `ETAG_STREAM_ARRAY_MIN_ITEMS`, `HTTP_MAX_SOCKETS`, `HTTPS_MAX_SOCKETS`, `MARKETPLACE_ALL_DATE_RANGE_CHUNK_DAYS`, `MARKETPLACE_ALL_DATE_RANGE_MAX_CHUNKS`, `RETRY_BUDGET`, `SSE_HEARTBEAT_MS`, `SWAGGER_SERVER_URL`, `UPSTREAM_TIMEOUT_MS` |
-| PlayFab and marketplace | 14 | `ADV_SEARCH_BATCH`, `ADV_SEARCH_MAX_BATCHES`, `DEFAULT_ALIAS`, `FETCH_CONCURRENCY`, `FX_USD_PER_EUR`, `MAX_FETCH_BATCHES`, `MAX_SEARCH_BATCHES`, `MULTILANG_ALL`, `MULTILANG_ENRICH_BATCH`, `MULTILANG_ENRICH_CONCURRENCY`, `OS`, `STORE_CONCURRENCY`, `STORE_MAX_FOR_PRICE_ENRICH`, `TITLE_ID` |
+| Other | 21 | `CATALOG_ACCESS_TOKEN`, `CATALOG_API_ORIGIN`, `CATALOG_BEARER_TOKEN`, `CATALOG_BRIDGE_COOKIE_SAMESITE`, `CATALOG_BRIDGE_TOKEN_EXPIRES_IN`, `CATALOG_BRIDGE_TOKEN_ROLE`, `CATALOG_BRIDGE_TOKEN_SUB`, `CATALOG_UPSTREAM_ORIGIN`, `COOKIE_SAMESITE`, `CREATOR_REGISTRY_CONFIG_URL`, `CREATORNAME_MODE`, `CSRF_COOKIE_NAME`, `ETAG_STREAM_ARRAY_MIN_ITEMS`, `HTTP_MAX_SOCKETS`, `HTTPS_MAX_SOCKETS`, `MARKETPLACE_ALL_DATE_RANGE_CHUNK_DAYS`, `MARKETPLACE_ALL_DATE_RANGE_MAX_CHUNKS`, `RETRY_BUDGET`, `SSE_HEARTBEAT_MS`, `SWAGGER_SERVER_URL`, `UPSTREAM_TIMEOUT_MS` |
+| PlayFab and marketplace | 15 | `ADV_SEARCH_BATCH`, `ADV_SEARCH_MAX_BATCHES`, `DEFAULT_ALIAS`, `FETCH_CONCURRENCY`, `FX_USD_PER_EUR`, `MAX_FETCH_BATCHES`, `MAX_SEARCH_BATCHES`, `MULTILANG_ALL`, `MULTILANG_ENRICH_BATCH`, `MULTILANG_ENRICH_CONCURRENCY`, `OS`, `PLAYFAB_CATALOG_BEARER_TOKEN`, `STORE_CONCURRENCY`, `STORE_MAX_FOR_PRICE_ENRICH`, `TITLE_ID` |
 | Rate limiting | 2 | `RATE_LIMIT_ENABLE`, `RATE_LIMIT_ENABLED` |
 | Runtime and security | 11 | `ADMIN_PASS`, `ADMIN_USER`, `CORS_ORIGINS`, `ENABLE_DOCS`, `JWT_SECRET`, `LOG_LEVEL`, `NODE_ENV`, `PORT`, `TRUST_PROXY`, `VALIDATE_REQUESTS`, `VALIDATE_RESPONSES` |
 | Watchers and events | 28 | `CREATOR_PARTNER_WATCH_INTERVAL_MS`, `ENABLE_CREATOR_PARTNER_WATCHER`, `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_SUBSCRIPTION_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_CREATED_LOOKBACK_MS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `ITEM_WATCH_STATE_FILE`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `SUBSCRIPTION_WATCH_INTERVAL_MS`, `SUBSCRIPTION_WATCH_STATE_FILE`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |

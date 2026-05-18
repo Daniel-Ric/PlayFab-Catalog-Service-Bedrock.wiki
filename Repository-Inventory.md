@@ -6,6 +6,7 @@
 
 ### Routes
 
+- `src/routes/catalogBridge.js`
 - `src/routes/creators.js`
 - `src/routes/events.js`
 - `src/routes/health.js`
@@ -66,6 +67,7 @@
 ### Services
 
 - `src/services/advancedSearchService.js`
+- `src/services/catalogBridgeService.js`
 - `src/services/creatorPartnerWatcher.js`
 - `src/services/creatorRegistryService.js`
 - `src/services/eventBus.js`
@@ -110,6 +112,7 @@
 ### Configuration
 
 - `src/config/cache.js`
+- `src/config/catalogBridge.js`
 - `src/config/eventNames.js`
 - `src/config/featuredServers.js`
 - `src/config/logger.js`
@@ -168,6 +171,7 @@
 
 ### Tests
 
+- `test/catalogBridge.test.js`
 - `test/creatorRegistryService.test.js`
 - `test/etag.test.js`
 - `test/eventPayload.test.js`
