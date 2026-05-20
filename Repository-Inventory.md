@@ -179,6 +179,7 @@
 - `test/itemWatcher.test.js`
 - `test/marketplaceFilters.test.js`
 - `test/marketplaceTokens.test.js`
+- `test/pagination.test.js`
 - `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
 - `test/webhookTarget.test.js`
