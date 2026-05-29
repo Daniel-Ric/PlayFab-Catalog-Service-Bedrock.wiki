@@ -175,7 +175,7 @@ Get all marketplace items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`tag` (query)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Parameters | `alias` (path, required)<br>`tag` (query)<br>`creatorName` (query)<br>`expand` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
