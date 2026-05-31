@@ -75,6 +75,7 @@
 - `src/services/featuredPersonaService.js`
 - `src/services/featuredServersService.js`
 - `src/services/itemWatcher.js`
+- `src/services/marketplaceSearchService.js`
 - `src/services/marketplaceService.js`
 - `src/services/priceWatcher.js`
 - `src/services/salesWatcher.js`
@@ -125,6 +126,7 @@
 - `src/docs/paths/creators.yml`
 - `src/docs/paths/events.stream.yaml`
 - `src/docs/paths/health.yaml`
+- `src/docs/paths/marketplace-resolve-batch.yaml`
 - `src/docs/paths/marketplace-resolve-friendly.yaml`
 - `src/docs/paths/marketplace-resolve.yaml`
 - `src/docs/paths/marketplace-search-advanced.yaml`
@@ -141,6 +143,7 @@
 - `src/docs/paths/marketplace.popular.yaml`
 - `src/docs/paths/marketplace.recommendations.yaml`
 - `src/docs/paths/marketplace.sales.yaml`
+- `src/docs/paths/marketplace.search-native.yaml`
 - `src/docs/paths/marketplace.search.yaml`
 - `src/docs/paths/marketplace.stats.yaml`
 - `src/docs/paths/marketplace.subscriptions.yaml`
@@ -160,6 +163,7 @@
 - `src/docs/schemas/FeaturedServer.yml`
 - `src/docs/schemas/Image.yml`
 - `src/docs/schemas/Item.yml`
+- `src/docs/schemas/MarketplaceSearchNative.yaml`
 - `src/docs/schemas/PaginatedItems.yaml`
 - `src/docs/schemas/PaginationMeta.yaml`
 - `src/docs/schemas/SaleEvent.yaml`
@@ -178,6 +182,7 @@
 - `test/featuredContentWatcher.test.js`
 - `test/itemWatcher.test.js`
 - `test/marketplaceFilters.test.js`
+- `test/marketplaceSearchService.test.js`
 - `test/marketplaceTokens.test.js`
 - `test/pagination.test.js`
 - `test/subscriptionWatcher.test.js`

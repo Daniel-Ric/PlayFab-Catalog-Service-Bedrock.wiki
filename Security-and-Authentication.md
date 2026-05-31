@@ -32,11 +32,17 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by itemId |
+| POST | `/marketplace/resolve/batch/{alias}` | Marketplace | Bearer JWT | Resolve multiple items by Id or AlternateId |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by FriendlyId |
 | GET | `/marketplace/sales` | Marketplace | Bearer JWT | Get current sales |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Bearer JWT | Get current sales for a specific title |
 | GET | `/marketplace/search/{alias}` | Marketplace | Bearer JWT | Search items by keyword |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Bearer JWT | Advanced search |
+| POST | `/marketplace/search/audit/{alias}` | Marketplace | Bearer JWT | Search-based content health audit |
+| POST | `/marketplace/search/items/{alias}` | Marketplace | Bearer JWT | Native PlayFab SearchItems |
+| POST | `/marketplace/search/localized/{alias}` | Marketplace | Bearer JWT | Localized SearchItems |
+| POST | `/marketplace/search/store/{alias}` | Marketplace | Bearer JWT | Store-scoped SearchItems |
+| GET | `/marketplace/search/suggest/{alias}` | Marketplace | Bearer JWT | Marketplace search suggestions |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Bearer JWT | Get a summary of items |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Bearer JWT | Get items by tag |
 | GET | `/session/{alias}` | Session | Bearer JWT | Get a PlayFab session for a title alias |

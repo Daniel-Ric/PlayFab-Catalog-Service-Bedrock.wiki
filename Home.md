@@ -37,12 +37,12 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | --- | --- | --- |
 | Routes | `src/routes` | 28 |
 | Controllers | `src/controllers` | 26 |
-| Services | `src/services` | 17 |
+| Services | `src/services` | 18 |
 | Middleware | `src/middleware` | 4 |
 | Utilities | `src/utils` | 15 |
-| OpenAPI path files | `src/docs/paths` | 28 |
-| OpenAPI schema files | `src/docs/schemas` | 16 |
-| Tests | `test` | 12 |
+| OpenAPI path files | `src/docs/paths` | 30 |
+| OpenAPI schema files | `src/docs/schemas` | 17 |
+| Tests | `test` | 13 |
 
 ## API Groups
 
@@ -53,7 +53,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 1 | `GET` | Protected |
-| Marketplace | 23 | `GET`, `POST` | 1 public |
+| Marketplace | 29 | `GET`, `POST` | 1 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -81,11 +81,17 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Get Realms Plus items | BearerAuth |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Get recommended items | BearerAuth |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Resolve wrapper to real item by itemId | BearerAuth |
+| POST | `/marketplace/resolve/batch/{alias}` | Marketplace | Resolve multiple items by Id or AlternateId | BearerAuth |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Resolve wrapper to real item by FriendlyId | BearerAuth |
 | GET | `/marketplace/sales` | Marketplace | Get current sales | BearerAuth |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Get current sales for a specific title | BearerAuth |
 | GET | `/marketplace/search/{alias}` | Marketplace | Search items by keyword | BearerAuth |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Advanced search | BearerAuth |
+| POST | `/marketplace/search/audit/{alias}` | Marketplace | Search-based content health audit | BearerAuth |
+| POST | `/marketplace/search/items/{alias}` | Marketplace | Native PlayFab SearchItems | BearerAuth |
+| POST | `/marketplace/search/localized/{alias}` | Marketplace | Localized SearchItems | BearerAuth |
+| POST | `/marketplace/search/store/{alias}` | Marketplace | Store-scoped SearchItems | BearerAuth |
+| GET | `/marketplace/search/suggest/{alias}` | Marketplace | Marketplace search suggestions | BearerAuth |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Get a summary of items | BearerAuth |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Get items by tag | BearerAuth |
 | GET | `/session/{alias}` | Session | Get a PlayFab session for a title alias | BearerAuth |

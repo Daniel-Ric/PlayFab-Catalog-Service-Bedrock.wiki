@@ -10,7 +10,7 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 
 | Schema | Type | Required Fields | Properties |
 | --- | --- | --- | --- |
-| `AdvancedSearchRequest` | object | - | `query`, `filters`, `sort` |
+| `AdvancedSearchRequest` | object | - | `mode`, `language`, `select`, `store`, `storeId`, `storeAlternateId`, `storeAlternateIdType`, `count`, `continuationToken`, `query`, `filters`, `sort` |
 | `AdvancedSearchResponse` | object | - | `items`, `meta`, `facets` |
 | `Creator` | object | `creatorName`, `displayName` | `creatorName`, `displayName` |
 | `Error` | object | `error` | `error` |
@@ -18,6 +18,17 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `FeaturedServer` | object | - | `count`, `items` |
 | `Image` | object | `Id`, `Url` | `Id`, `Tag`, `Type`, `Url` |
 | `Item` | object | `Id`, `Images` | `Id`, `Title`, `StartDate`, `Images`, `DisplayProperties` |
+| `MarketplaceLocalizedSearchRequest` | object | - | - |
+| `MarketplaceLocalizedSearchResponse` | object | - | `languages`, `meta` |
+| `MarketplaceResolveBatchRequest` | object | - | `ids`, `itemIds`, `alternateIds` |
+| `MarketplaceResolveBatchResponse` | object | - | `items`, `meta` |
+| `MarketplaceSearchAuditRequest` | object | - | - |
+| `MarketplaceSearchAuditResponse` | object | - | `items`, `summary`, `pagination`, `meta` |
+| `MarketplaceSearchItemsRequest` | object | - | `search`, `query`, `filter`, `orderBy`, `select`, `language`, `count`, `continuationToken`, `store`, `storeId`, `storeAlternateId`, `storeAlternateIdType`, `includeRaw` |
+| `MarketplaceSearchItemSummary` | object | - | `id`, `friendlyId`, `title`, `description`, `creatorId`, `creatorName`, `thumbnail`, `contentType`, `tags`, `platforms`, `price`, `rating`, `deepLinks`, `creationDate`, `startDate`, `lastModifiedDate`, `clientUrl` |
+| `MarketplaceSearchResponse` | object | - | `items`, `pagination`, `meta` |
+| `MarketplaceSearchStoreRef` | object | - | `id`, `Id`, `alternateId`, `AlternateId` |
+| `MarketplaceSearchSuggestionsResponse` | object | - | `suggestions`, `meta` |
 | `PaginatedItems` | object | - | `items`, `meta` |
 | `PaginationMeta` | object | - | `total`, `page`, `pageSize`, `skip`, `limit`, `hasNext`, `nextPage`, `start`, `end` |
 | `PriceAmount` | object | `currencyId`, `amount` | `currencyId`, `amount` |

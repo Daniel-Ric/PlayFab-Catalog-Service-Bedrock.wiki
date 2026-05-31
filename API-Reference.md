@@ -30,11 +30,17 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Get Realms Plus items | BearerAuth |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Get recommended items | BearerAuth |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Resolve wrapper to real item by itemId | BearerAuth |
+| POST | `/marketplace/resolve/batch/{alias}` | Marketplace | Resolve multiple items by Id or AlternateId | BearerAuth |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Resolve wrapper to real item by FriendlyId | BearerAuth |
 | GET | `/marketplace/sales` | Marketplace | Get current sales | BearerAuth |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Get current sales for a specific title | BearerAuth |
 | GET | `/marketplace/search/{alias}` | Marketplace | Search items by keyword | BearerAuth |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Advanced search | BearerAuth |
+| POST | `/marketplace/search/audit/{alias}` | Marketplace | Search-based content health audit | BearerAuth |
+| POST | `/marketplace/search/items/{alias}` | Marketplace | Native PlayFab SearchItems | BearerAuth |
+| POST | `/marketplace/search/localized/{alias}` | Marketplace | Localized SearchItems | BearerAuth |
+| POST | `/marketplace/search/store/{alias}` | Marketplace | Store-scoped SearchItems | BearerAuth |
+| GET | `/marketplace/search/suggest/{alias}` | Marketplace | Marketplace search suggestions | BearerAuth |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Get a summary of items | BearerAuth |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Get items by tag | BearerAuth |
 | GET | `/session/{alias}` | Session | Get a PlayFab session for a title alias | BearerAuth |
@@ -57,7 +63,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 1 | `GET` | Protected |
-| Marketplace | 23 | `GET`, `POST` | 1 public |
+| Marketplace | 29 | `GET`, `POST` | 1 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -85,11 +91,17 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |
 | GET | `/marketplace/resolve/{alias}/{itemId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by itemId |
+| POST | `/marketplace/resolve/batch/{alias}` | Marketplace | Bearer JWT | Resolve multiple items by Id or AlternateId |
 | GET | `/marketplace/resolve/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Resolve wrapper to real item by FriendlyId |
 | GET | `/marketplace/sales` | Marketplace | Bearer JWT | Get current sales |
 | GET | `/marketplace/sales/{alias}` | Marketplace | Bearer JWT | Get current sales for a specific title |
 | GET | `/marketplace/search/{alias}` | Marketplace | Bearer JWT | Search items by keyword |
 | POST | `/marketplace/search/advanced/{alias}` | Marketplace | Bearer JWT | Advanced search |
+| POST | `/marketplace/search/audit/{alias}` | Marketplace | Bearer JWT | Search-based content health audit |
+| POST | `/marketplace/search/items/{alias}` | Marketplace | Bearer JWT | Native PlayFab SearchItems |
+| POST | `/marketplace/search/localized/{alias}` | Marketplace | Bearer JWT | Localized SearchItems |
+| POST | `/marketplace/search/store/{alias}` | Marketplace | Bearer JWT | Store-scoped SearchItems |
+| GET | `/marketplace/search/suggest/{alias}` | Marketplace | Bearer JWT | Marketplace search suggestions |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Bearer JWT | Get a summary of items |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Bearer JWT | Get items by tag |
 | GET | `/session/{alias}` | Session | Bearer JWT | Get a PlayFab session for a title alias |
@@ -333,6 +345,17 @@ Resolve wrapper to real item by itemId
 | Request body | - |
 | Responses | `200` OK `Item`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error` |
 
+### POST /marketplace/resolve/batch/{alias}
+
+Resolve multiple items by Id or AlternateId
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required) |
+| Request body | `MarketplaceResolveBatchRequest` |
+| Responses | `200` OK `MarketplaceResolveBatchResponse`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error` |
+
 ### GET /marketplace/resolve/friendly/{alias}/{friendlyId}
 
 Resolve wrapper to real item by FriendlyId
@@ -387,6 +410,61 @@ Advanced search
 | Parameters | `alias` (path, required)<br>`page` (query)<br>`pageSize` (query) |
 | Request body | `AdvancedSearchRequest` |
 | Responses | `200` OK `AdvancedSearchResponse`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
+
+### POST /marketplace/search/audit/{alias}
+
+Search-based content health audit
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required) |
+| Request body | `MarketplaceSearchAuditRequest` |
+| Responses | `200` OK `MarketplaceSearchAuditResponse`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error` |
+
+### POST /marketplace/search/items/{alias}
+
+Native PlayFab SearchItems
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required) |
+| Request body | `MarketplaceSearchItemsRequest` |
+| Responses | `200` OK `MarketplaceSearchResponse`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error` |
+
+### POST /marketplace/search/localized/{alias}
+
+Localized SearchItems
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required) |
+| Request body | `MarketplaceLocalizedSearchRequest` |
+| Responses | `200` OK `MarketplaceLocalizedSearchResponse`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error` |
+
+### POST /marketplace/search/store/{alias}
+
+Store-scoped SearchItems
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required) |
+| Request body | `MarketplaceSearchItemsRequest` |
+| Responses | `200` OK `MarketplaceSearchResponse`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error` |
+
+### GET /marketplace/search/suggest/{alias}
+
+Marketplace search suggestions
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required)<br>`q` (query, required)<br>`language` (query)<br>`filter` (query)<br>`count` (query) |
+| Request body | - |
+| Responses | `200` OK `MarketplaceSearchSuggestionsResponse`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error` |
 
 ### GET /marketplace/summary/{alias}
 
