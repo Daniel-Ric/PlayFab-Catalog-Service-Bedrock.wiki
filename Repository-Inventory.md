@@ -108,6 +108,7 @@
 - `src/utils/projectors.js`
 - `src/utils/storage.js`
 - `src/utils/titles.js`
+- `src/utils/watcherRun.js`
 - `src/utils/webhookTarget.js`
 
 ### Configuration
@@ -187,4 +188,5 @@
 - `test/pagination.test.js`
 - `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
+- `test/watcherRun.test.js`
 - `test/webhookTarget.test.js`

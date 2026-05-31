@@ -39,10 +39,10 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Controllers | `src/controllers` | 26 |
 | Services | `src/services` | 18 |
 | Middleware | `src/middleware` | 4 |
-| Utilities | `src/utils` | 15 |
+| Utilities | `src/utils` | 16 |
 | OpenAPI path files | `src/docs/paths` | 30 |
 | OpenAPI schema files | `src/docs/schemas` | 17 |
-| Tests | `test` | 13 |
+| Tests | `test` | 14 |
 
 ## API Groups
 

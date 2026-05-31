@@ -33,6 +33,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/pagination.test.js` | 1 | Project behavior |
 | `test/subscriptionWatcher.test.js` | 9 | Project behavior |
 | `test/titles.test.js` | 2 | Title alias resolution and title data behavior |
+| `test/watcherRun.test.js` | 2 | Project behavior |
 | `test/webhookTarget.test.js` | 9 | Webhook URL safety and target validation |
 
 ```bash
