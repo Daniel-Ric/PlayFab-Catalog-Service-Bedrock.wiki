@@ -187,7 +187,7 @@ Get all marketplace items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`tag` (query)<br>`creatorName` (query)<br>`expand` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Parameters | `alias` (path, required)<br>`tag` (query)<br>`creatorName` (query)<br>`expand` (query)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -198,7 +198,7 @@ Compare items of a creator across titles
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `creatorName` (path, required)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query) |
+| Parameters | `creatorName` (path, required)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query) |
 | Request body | - |
 | Responses | `200` OK `object`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Creator not found `Error`<br>`500` Server error `Error` |
 
@@ -242,7 +242,7 @@ Get free items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -264,7 +264,7 @@ Get latest marketplace items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`count` (query)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Parameters | `alias` (path, required)<br>`count` (query)<br>`creatorName` (query)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -275,7 +275,7 @@ Get Marketplace Pass items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -308,7 +308,7 @@ Get popular items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -319,7 +319,7 @@ Get Realms Plus items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -396,7 +396,7 @@ Search items by keyword
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`keyword` (query, required)<br>`contentType` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`keyword` (query, required)<br>`contentType` (query)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query)<br>`orderBy` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -484,7 +484,7 @@ Get items by tag
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`tag` (path, required)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Parameters | `alias` (path, required)<br>`tag` (path, required)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 

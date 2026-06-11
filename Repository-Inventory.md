@@ -19,6 +19,7 @@
 - `src/routes/marketplace/free.js`
 - `src/routes/marketplace/friendly.js`
 - `src/routes/marketplace/latest.js`
+- `src/routes/marketplace/listOptionsQuery.js`
 - `src/routes/marketplace/mc-token.js`
 - `src/routes/marketplace/player-search.js`
 - `src/routes/marketplace/popular.js`
