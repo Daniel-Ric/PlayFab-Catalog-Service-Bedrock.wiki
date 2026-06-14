@@ -27,7 +27,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/eventPayload.test.js` | 3 | Event payload shaping |
 | `test/featuredContentWatcher.test.js` | 6 | Featured content watcher payload generation |
 | `test/itemWatcher.test.js` | 22 | Item watcher change classification |
-| `test/marketplaceFilters.test.js` | 21 | Advanced marketplace filter building |
+| `test/marketplaceFilters.test.js` | 22 | Advanced marketplace filter building |
 | `test/marketplaceSearchService.test.js` | 6 | Project behavior |
 | `test/marketplaceTokens.test.js` | 6 | Marketplace entity token input handling |
 | `test/pagination.test.js` | 1 | Project behavior |
@@ -55,7 +55,7 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | Dependency | Version |
 | --- | --- |
 | `async-mutex` | `^0.5.0` |
-| `axios` | `^1.16.1` |
+| `axios` | `^1.17.0` |
 | `body-parser` | `^2.2.0` |
 | `bottleneck` | `^2.19.5` |
 | `chalk` | `^5.5.0` |
@@ -67,13 +67,13 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `express-rate-limit` | `^8.5.2` |
 | `express-validator` | `^7.2.1` |
 | `fast-json-stable-stringify` | `^2.1.0` |
-| `helmet` | `^8.1.0` |
-| `inquirer` | `^14.0.0` |
+| `helmet` | `^8.2.0` |
+| `inquirer` | `^14.0.2` |
 | `jsonwebtoken` | `^9.0.2` |
-| `lru-cache` | `^11.5.0` |
+| `lru-cache` | `^11.5.1` |
 | `node-cache` | `^5.1.2` |
 | `prompts` | `^2.4.2` |
 | `swagger-ui-express` | `^5.0.1` |
-| `undici` | `^8.3.0` |
+| `undici` | `^8.4.1` |
 | `winston` | `^3.17.0` |
 | `yamljs` | `^0.3.0` |
