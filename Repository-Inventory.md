@@ -85,6 +85,7 @@
 - `src/services/sseHub.js`
 - `src/services/subscriptionWatcher.js`
 - `src/services/trendingWatcher.js`
+- `src/services/versionUpdateService.js`
 - `src/services/webhookDispatcher.js`
 - `src/services/webhookService.js`
 
