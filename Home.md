@@ -35,9 +35,9 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 
 | Area | Directory | Files |
 | --- | --- | --- |
-| Routes | `src/routes` | 29 |
-| Controllers | `src/controllers` | 26 |
-| Services | `src/services` | 18 |
+| Routes | `src/routes` | 30 |
+| Controllers | `src/controllers` | 27 |
+| Services | `src/services` | 19 |
 | Middleware | `src/middleware` | 4 |
 | Utilities | `src/utils` | 16 |
 | OpenAPI path files | `src/docs/paths` | 30 |
