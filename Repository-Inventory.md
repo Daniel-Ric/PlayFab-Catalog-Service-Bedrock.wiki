@@ -34,6 +34,7 @@
 - `src/routes/marketplace/tag.js`
 - `src/routes/session.js`
 - `src/routes/titles.js`
+- `src/routes/version.js`
 - `src/routes/webhooks.js`
 
 ### Controllers
@@ -63,6 +64,7 @@
 - `src/controllers/marketplace/tagController.js`
 - `src/controllers/sessionController.js`
 - `src/controllers/titlesController.js`
+- `src/controllers/versionController.js`
 - `src/controllers/webhookController.js`
 
 ### Services
