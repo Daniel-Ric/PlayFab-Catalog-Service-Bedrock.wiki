@@ -47,6 +47,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/titles` | Titles | List all titles | BearerAuth |
 | POST | `/titles` | Titles | Create a title | BearerAuth |
 | DELETE | `/titles/{alias}` | Titles | Delete a title | BearerAuth |
+| GET | `/version` | Health | Service version and GitHub update status | BearerAuth |
 | GET | `/webhooks` | Admin | List webhooks | BearerAuth |
 | POST | `/webhooks` | Admin | Create webhook | BearerAuth |
 | DELETE | `/webhooks/{id}` | Admin | Delete webhook | BearerAuth |
@@ -62,7 +63,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Auth | 1 | `POST` | 1 public |
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
-| Health | 1 | `GET` | Protected |
+| Health | 2 | `GET` | Protected |
 | Marketplace | 29 | `GET`, `POST` | 1 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
@@ -108,6 +109,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/titles` | Titles | Bearer JWT | List all titles |
 | POST | `/titles` | Titles | Bearer JWT | Create a title |
 | DELETE | `/titles/{alias}` | Titles | Bearer JWT | Delete a title |
+| GET | `/version` | Health | Bearer JWT | Service version and GitHub update status |
 | GET | `/webhooks` | Admin | Bearer JWT | List webhooks |
 | POST | `/webhooks` | Admin | Bearer JWT | Create webhook |
 | DELETE | `/webhooks/{id}` | Admin | Bearer JWT | Delete webhook |
@@ -153,6 +155,17 @@ Health and configuration status
 | Parameters | - |
 | Request body | - |
 | Responses | `200` OK `object`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
+
+### GET /version
+
+Service version and GitHub update status
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `refresh` (query)<br>`includePrerelease` (query)<br>`source` (query) |
+| Request body | - |
+| Responses | `200` Version and update status `object`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
 
 ## Auth
 

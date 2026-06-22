@@ -49,6 +49,7 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/titles` | Titles | Bearer JWT | List all titles |
 | POST | `/titles` | Titles | Bearer JWT | Create a title |
 | DELETE | `/titles/{alias}` | Titles | Bearer JWT | Delete a title |
+| GET | `/version` | Health | Bearer JWT | Service version and GitHub update status |
 | GET | `/webhooks` | Admin | Bearer JWT | List webhooks |
 | POST | `/webhooks` | Admin | Bearer JWT | Create webhook |
 | DELETE | `/webhooks/{id}` | Admin | Bearer JWT | Delete webhook |

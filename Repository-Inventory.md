@@ -156,6 +156,7 @@
 - `src/docs/paths/marketplace.tag.yaml`
 - `src/docs/paths/session.yml`
 - `src/docs/paths/titles.yml`
+- `src/docs/paths/version.yaml`
 - `src/docs/paths/webhooks.yaml`
 
 ### OpenAPI Schemas
