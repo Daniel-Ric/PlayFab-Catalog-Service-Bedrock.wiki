@@ -192,5 +192,6 @@
 - `test/pagination.test.js`
 - `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
+- `test/versionUpdateService.test.js`
 - `test/watcherRun.test.js`
 - `test/webhookTarget.test.js`
