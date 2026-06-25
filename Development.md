@@ -56,8 +56,8 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | Dependency | Version |
 | --- | --- |
 | `async-mutex` | `^0.5.0` |
-| `axios` | `^1.17.0` |
-| `body-parser` | `^2.2.0` |
+| `axios` | `^1.18.1` |
+| `body-parser` | `^2.3.0` |
 | `bottleneck` | `^2.19.5` |
 | `chalk` | `^5.5.0` |
 | `compression` | `^1.8.1` |
