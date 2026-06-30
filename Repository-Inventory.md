@@ -191,6 +191,7 @@
 - `test/marketplaceSearchService.test.js`
 - `test/marketplaceTokens.test.js`
 - `test/pagination.test.js`
+- `test/salesWatcher.test.js`
 - `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
 - `test/versionUpdateService.test.js`

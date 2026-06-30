@@ -33,7 +33,7 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `PaginationMeta` | object | - | `total`, `page`, `pageSize`, `skip`, `limit`, `hasNext`, `nextPage`, `start`, `end` |
 | `PriceAmount` | object | `currencyId`, `amount` | `currencyId`, `amount` |
 | `Sale` | object | `id`, `items` | `id`, `catalogVersion`, `title`, `description`, `startDate`, `endDate`, `discountPercent`, `virtualCurrencyPrices`, `realCurrencyPrices`, `tags`, `platforms`, `items` |
-| `SaleEvent` | object | - | `ts`, `changes` |
+| `SaleEvent` | object | - | `ts`, `stores`, `count`, `totalItems`, `itemsPerCreator`, `sales`, `items`, `changes` |
 | `SaleItem` | object | `id`, `prices` | `id`, `prices`, `catalogVersion`, `customData`, `contentType`, `title`, `description`, `tags`, `platforms`, `keywords`, `images`, `virtualCurrencyPrices`, `realCurrencyPrices`, `rawItem` |
 | `SalesOverview` | object | `totalItems`, `itemsPerCreator`, `sales` | `totalItems`, `itemsPerCreator`, `sales` |
 | `Title` | object | `alias`, `id` | `alias`, `id`, `notes` |
