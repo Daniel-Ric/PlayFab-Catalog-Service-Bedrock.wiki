@@ -28,7 +28,8 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `MarketplaceSearchItemSummary` | object | - | `id`, `friendlyId`, `title`, `description`, `creatorId`, `creatorName`, `thumbnail`, `contentType`, `tags`, `platforms`, `price`, `rating`, `deepLinks`, `creationDate`, `startDate`, `lastModifiedDate`, `clientUrl` |
 | `MarketplaceSearchResponse` | object | - | `items`, `pagination`, `meta` |
 | `MarketplaceSearchStoreRef` | object | - | `id`, `Id`, `alternateId`, `AlternateId` |
-| `MarketplaceSearchSuggestionsResponse` | object | - | `suggestions`, `meta` |
+| `MarketplaceSearchSuggestion` | object | - | `type`, `value`, `itemId`, `friendlyId`, `thumbnail`, `creatorName`, `score` |
+| `MarketplaceSearchSuggestionsResponse` | object | - | `suggestions`, `groups`, `meta` |
 | `PaginatedItems` | object | - | `items`, `meta` |
 | `PaginationMeta` | object | - | `total`, `page`, `pageSize`, `skip`, `limit`, `hasNext`, `nextPage`, `start`, `end` |
 | `PriceAmount` | object | `currencyId`, `amount` | `currencyId`, `amount` |
