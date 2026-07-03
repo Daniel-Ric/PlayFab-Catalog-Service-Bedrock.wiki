@@ -24,14 +24,14 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/catalogBridge.test.js` | 8 | Project behavior |
 | `test/creatorRegistryService.test.js` | 4 | Project behavior |
 | `test/etag.test.js` | 2 | Project behavior |
-| `test/eventPayload.test.js` | 4 | Event payload shaping |
+| `test/eventPayload.test.js` | 5 | Event payload shaping |
 | `test/featuredContentWatcher.test.js` | 6 | Featured content watcher payload generation |
 | `test/itemWatcher.test.js` | 22 | Item watcher change classification |
 | `test/marketplaceFilters.test.js` | 22 | Advanced marketplace filter building |
-| `test/marketplaceSearchService.test.js` | 8 | Project behavior |
+| `test/marketplaceSearchService.test.js` | 9 | Project behavior |
 | `test/marketplaceTokens.test.js` | 6 | Marketplace entity token input handling |
 | `test/pagination.test.js` | 1 | Project behavior |
-| `test/salesWatcher.test.js` | 2 | Project behavior |
+| `test/salesWatcher.test.js` | 3 | Project behavior |
 | `test/subscriptionWatcher.test.js` | 9 | Project behavior |
 | `test/titles.test.js` | 2 | Title alias resolution and title data behavior |
 | `test/versionUpdateService.test.js` | 7 | Project behavior |
