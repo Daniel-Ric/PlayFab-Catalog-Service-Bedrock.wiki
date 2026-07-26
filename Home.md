@@ -42,7 +42,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Utilities | `src/utils` | 16 |
 | OpenAPI path files | `src/docs/paths` | 31 |
 | OpenAPI schema files | `src/docs/schemas` | 17 |
-| Tests | `test` | 16 |
+| Tests | `test` | 17 |
 
 ## API Groups
 
