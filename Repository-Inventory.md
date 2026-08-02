@@ -182,6 +182,7 @@
 ### Tests
 
 - `test/catalogBridge.test.js`
+- `test/catalogPagination.test.js`
 - `test/creatorRegistryService.test.js`
 - `test/etag.test.js`
 - `test/eventPayload.test.js`

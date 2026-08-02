@@ -22,6 +22,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | Test File | Cases | Coverage Area |
 | --- | --- | --- |
 | `test/catalogBridge.test.js` | 10 | Project behavior |
+| `test/catalogPagination.test.js` | 3 | Project behavior |
 | `test/creatorRegistryService.test.js` | 4 | Project behavior |
 | `test/etag.test.js` | 2 | Project behavior |
 | `test/eventPayload.test.js` | 6 | Event payload shaping |
