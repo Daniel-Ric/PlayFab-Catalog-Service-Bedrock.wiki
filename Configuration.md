@@ -26,6 +26,11 @@ Configuration is driven by environment variables. The table below is discovered 
 | `CATALOG_BRIDGE_TOKEN_SUB` | `src/scripts/generate-bridge-token.js` |
 | `CATALOG_SEARCH_UNKNOWN_TOTAL_MAX_BATCHES` | `src/utils/playfab.js` |
 | `CATALOG_UPSTREAM_ORIGIN` | `src/config/catalogBridge.js` |
+| `CONTENT_UPDATE_WATCH_INTERVAL_MS` | `src/services/contentUpdateWatcher.js` |
+| `CONTENT_UPDATE_WATCH_ITEMS_PER_REQUEST` | `src/services/contentUpdateWatcher.js` |
+| `CONTENT_UPDATE_WATCH_MAX_ITEMS` | `src/services/contentUpdateWatcher.js` |
+| `CONTENT_UPDATE_WATCH_OVERLAP_MS` | `src/services/contentUpdateWatcher.js` |
+| `CONTENT_UPDATE_WATCH_STATE_FILE` | `src/services/contentUpdateWatcher.js` |
 | `COOKIE_SAMESITE` | `src/config/catalogBridge.js` |
 | `CORS_ORIGINS` | `src/utils/corsOrigins.js` |
 | `CREATOR_PARTNER_WATCH_INTERVAL_MS` | `src/services/creatorPartnerWatcher.js` |
@@ -37,6 +42,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `DATA_TTL_MS` | `src/config/cache.js` |
 | `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `DETAILS_TTL_MS` | `src/controllers/marketplace/detailsController.js` |
+| `ENABLE_CONTENT_UPDATE_WATCHER` | `src/controllers/healthController.js`<br>`src/index.js` |
 | `ENABLE_CREATOR_PARTNER_WATCHER` | `src/index.js` |
 | `ENABLE_DOCS` | `src/index.js` |
 | `ENABLE_FEATURED_CONTENT_WATCHER` | `src/index.js` |
@@ -101,7 +107,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `MULTILANG_ENRICH_BATCH` | `src/services/marketplaceService.js` |
 | `MULTILANG_ENRICH_CONCURRENCY` | `src/services/marketplaceService.js` |
 | `NODE_ENV` | `src/config/catalogBridge.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
-| `OS` | `src/controllers/healthController.js`<br>`src/controllers/sessionController.js`<br>`src/services/advancedSearchService.js`<br>`src/services/featuredServersService.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceSearchService.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `OS` | `src/controllers/healthController.js`<br>`src/controllers/sessionController.js`<br>`src/services/advancedSearchService.js`<br>`src/services/contentUpdateWatcher.js`<br>`src/services/featuredServersService.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceSearchService.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `PLAYFAB_CATALOG_BEARER_TOKEN` | `src/config/catalogBridge.js` |
 | `PORT` | `src/config/swagger.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
 | `PRICE_WATCH_INTERVAL_MS` | `src/services/priceWatcher.js` |
@@ -159,7 +165,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | PlayFab and marketplace | 17 | `ADV_SEARCH_BATCH`, `ADV_SEARCH_CONCURRENCY`, `ADV_SEARCH_CURSOR_MAX_PAGES_PER_REQUEST`, `ADV_SEARCH_MAX_BATCHES`, `DEFAULT_ALIAS`, `FETCH_CONCURRENCY`, `FX_USD_PER_EUR`, `MAX_FETCH_BATCHES`, `MAX_SEARCH_BATCHES`, `MULTILANG_ALL`, `MULTILANG_ENRICH_BATCH`, `MULTILANG_ENRICH_CONCURRENCY`, `OS`, `PLAYFAB_CATALOG_BEARER_TOKEN`, `STORE_CONCURRENCY`, `STORE_MAX_FOR_PRICE_ENRICH`, `TITLE_ID` |
 | Rate limiting | 2 | `RATE_LIMIT_ENABLE`, `RATE_LIMIT_ENABLED` |
 | Runtime and security | 11 | `ADMIN_PASS`, `ADMIN_USER`, `CORS_ORIGINS`, `ENABLE_DOCS`, `JWT_SECRET`, `LOG_LEVEL`, `NODE_ENV`, `PORT`, `TRUST_PROXY`, `VALIDATE_REQUESTS`, `VALIDATE_RESPONSES` |
-| Watchers and events | 30 | `CREATOR_PARTNER_WATCH_INTERVAL_MS`, `ENABLE_CREATOR_PARTNER_WATCHER`, `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_SUBSCRIPTION_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_CREATED_LOOKBACK_MS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `ITEM_WATCH_STATE_FILE`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `SALES_WATCH_ITEM_BATCH_SIZE`, `SALES_WATCH_ITEM_CONCURRENCY`, `SUBSCRIPTION_WATCH_INTERVAL_MS`, `SUBSCRIPTION_WATCH_STATE_FILE`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |
+| Watchers and events | 36 | `CONTENT_UPDATE_WATCH_INTERVAL_MS`, `CONTENT_UPDATE_WATCH_ITEMS_PER_REQUEST`, `CONTENT_UPDATE_WATCH_MAX_ITEMS`, `CONTENT_UPDATE_WATCH_OVERLAP_MS`, `CONTENT_UPDATE_WATCH_STATE_FILE`, `CREATOR_PARTNER_WATCH_INTERVAL_MS`, `ENABLE_CONTENT_UPDATE_WATCHER`, `ENABLE_CREATOR_PARTNER_WATCHER`, `ENABLE_FEATURED_CONTENT_WATCHER`, `ENABLE_ITEM_WATCHER`, `ENABLE_PRICE_WATCHER`, `ENABLE_SALES_WATCHER`, `ENABLE_SUBSCRIPTION_WATCHER`, `ENABLE_TRENDING_WATCHER`, `FEATURED_CONTENT_WATCH_INTERVAL_MS`, `FEATURED_PRIMARY_ALIAS`, `ITEM_WATCH_BOOTSTRAP_ITEMS_PER_REQUEST`, `ITEM_WATCH_BOOTSTRAP_MAX_ITEMS`, `ITEM_WATCH_CREATED_LOOKBACK_MS`, `ITEM_WATCH_INTERVAL_MS`, `ITEM_WATCH_ITEMS_PER_REQUEST`, `ITEM_WATCH_MAX_ITEMS`, `ITEM_WATCH_OVERLAP_MS`, `ITEM_WATCH_STATE_FILE`, `PRICE_WATCH_INTERVAL_MS`, `PRICE_WATCH_MAX_STORES`, `SALES_WATCH_INTERVAL_MS`, `SALES_WATCH_ITEM_BATCH_SIZE`, `SALES_WATCH_ITEM_CONCURRENCY`, `SUBSCRIPTION_WATCH_INTERVAL_MS`, `SUBSCRIPTION_WATCH_STATE_FILE`, `TRENDING_INTERVAL_MS`, `TRENDING_PAGE_TOP`, `TRENDING_PAGES`, `TRENDING_TOP_N`, `TRENDING_WINDOW_HOURS` |
 | Webhooks | 6 | `WEBHOOK_CONCURRENCY`, `WEBHOOK_MAX_RETRIES`, `WEBHOOK_QUEUE_MAX`, `WEBHOOK_RETRY_BASE_MS`, `WEBHOOK_RETRY_MAX_MS`, `WEBHOOK_TIMEOUT_MS` |
 
 ## Required Runtime Values

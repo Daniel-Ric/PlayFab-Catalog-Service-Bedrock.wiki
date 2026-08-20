@@ -71,6 +71,7 @@
 
 - `src/services/advancedSearchService.js`
 - `src/services/catalogBridgeService.js`
+- `src/services/contentUpdateWatcher.js`
 - `src/services/creatorPartnerWatcher.js`
 - `src/services/creatorRegistryService.js`
 - `src/services/eventBus.js`
@@ -183,6 +184,7 @@
 
 - `test/catalogBridge.test.js`
 - `test/catalogPagination.test.js`
+- `test/contentUpdateWatcher.test.js`
 - `test/creatorRegistryService.test.js`
 - `test/etag.test.js`
 - `test/eventPayload.test.js`
