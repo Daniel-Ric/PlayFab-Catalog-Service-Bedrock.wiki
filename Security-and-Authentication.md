@@ -18,6 +18,7 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | POST | `/login` | Auth | Public | Login to receive a JWT |
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Bearer JWT | Get statistics for a creator |
 | GET | `/marketplace/all/{alias}` | Marketplace | Bearer JWT | Get all marketplace items |
+| GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item availability and store matrix |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Bearer JWT | Compare items of a creator across titles |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
@@ -27,7 +28,6 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
 | GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |
-| POST | `/marketplace/player/search/{alias}` | Marketplace | Bearer JWT | Search the player marketplace with entity tokens |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Bearer JWT | Get popular items |
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |
@@ -45,7 +45,7 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/search/suggest/{alias}` | Marketplace | Bearer JWT | Marketplace search suggestions |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Bearer JWT | Get a summary of items |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Bearer JWT | Get items by tag |
-| GET | `/session/{alias}` | Session | Bearer JWT | Get a PlayFab session for a title alias |
+| GET | `/session/{alias}` | Session | Bearer JWT | Get PlayFab authentication status for a title alias |
 | GET | `/titles` | Titles | Bearer JWT | List all titles |
 | POST | `/titles` | Titles | Bearer JWT | Create a title |
 | DELETE | `/titles/{alias}` | Titles | Bearer JWT | Delete a title |

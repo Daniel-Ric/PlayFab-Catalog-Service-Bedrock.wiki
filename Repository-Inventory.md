@@ -11,6 +11,7 @@
 - `src/routes/events.js`
 - `src/routes/health.js`
 - `src/routes/marketplace/all.js`
+- `src/routes/marketplace/availability.js`
 - `src/routes/marketplace/compare.js`
 - `src/routes/marketplace/dateQuery.js`
 - `src/routes/marketplace/details.js`
@@ -21,7 +22,6 @@
 - `src/routes/marketplace/latest.js`
 - `src/routes/marketplace/listOptionsQuery.js`
 - `src/routes/marketplace/mc-token.js`
-- `src/routes/marketplace/player-search.js`
 - `src/routes/marketplace/popular.js`
 - `src/routes/marketplace/recommendations.js`
 - `src/routes/marketplace/resolve.js`
@@ -43,6 +43,7 @@
 - `src/controllers/eventsController.js`
 - `src/controllers/healthController.js`
 - `src/controllers/marketplace/allController.js`
+- `src/controllers/marketplace/availabilityController.js`
 - `src/controllers/marketplace/compareController.js`
 - `src/controllers/marketplace/detailsController.js`
 - `src/controllers/marketplace/featuredPersonaController.js`
@@ -51,7 +52,6 @@
 - `src/controllers/marketplace/friendlyController.js`
 - `src/controllers/marketplace/latestController.js`
 - `src/controllers/marketplace/mcTokenController.js`
-- `src/controllers/marketplace/playerSearchController.js`
 - `src/controllers/marketplace/popularController.js`
 - `src/controllers/marketplace/recommendationsController.js`
 - `src/controllers/marketplace/resolveController.js`
@@ -70,6 +70,7 @@
 ### Services
 
 - `src/services/advancedSearchService.js`
+- `src/services/availabilityService.js`
 - `src/services/catalogBridgeService.js`
 - `src/services/contentUpdateWatcher.js`
 - `src/services/creatorPartnerWatcher.js`
@@ -81,6 +82,7 @@
 - `src/services/itemWatcher.js`
 - `src/services/marketplaceSearchService.js`
 - `src/services/marketplaceService.js`
+- `src/services/playfabUpstreamGuard.js`
 - `src/services/priceWatcher.js`
 - `src/services/salesWatcher.js`
 - `src/services/sseHub.js`
@@ -100,6 +102,7 @@
 ### Utilities
 
 - `src/utils/cacheKey.js`
+- `src/utils/catalogSanitizer.js`
 - `src/utils/corsOrigins.js`
 - `src/utils/creators.js`
 - `src/utils/eventPayload.js`
@@ -107,7 +110,6 @@
 - `src/utils/hash.js`
 - `src/utils/marketplaceFilters.js`
 - `src/utils/marketplaceSubscriptions.js`
-- `src/utils/marketplaceTokens.js`
 - `src/utils/pagination.js`
 - `src/utils/playfab.js`
 - `src/utils/projectors.js`
@@ -124,6 +126,7 @@
 - `src/config/featuredServers.js`
 - `src/config/logger.js`
 - `src/config/rateLimiter.js`
+- `src/config/runtimeValidation.js`
 - `src/config/swagger.js`
 
 ### OpenAPI Paths
@@ -137,6 +140,7 @@
 - `src/docs/paths/marketplace-resolve.yaml`
 - `src/docs/paths/marketplace-search-advanced.yaml`
 - `src/docs/paths/marketplace.all.yaml`
+- `src/docs/paths/marketplace.availability.yaml`
 - `src/docs/paths/marketplace.compare.yaml`
 - `src/docs/paths/marketplace.details.yaml`
 - `src/docs/paths/marketplace.featured-persona.yaml`
@@ -145,7 +149,6 @@
 - `src/docs/paths/marketplace.friendly.yaml`
 - `src/docs/paths/marketplace.latest.yaml`
 - `src/docs/paths/marketplace.mc-token.yaml`
-- `src/docs/paths/marketplace.player-search.yaml`
 - `src/docs/paths/marketplace.popular.yaml`
 - `src/docs/paths/marketplace.recommendations.yaml`
 - `src/docs/paths/marketplace.sales.yaml`
@@ -182,8 +185,11 @@
 
 ### Tests
 
+- `test/availabilityService.test.js`
+- `test/cacheMetrics.test.js`
 - `test/catalogBridge.test.js`
 - `test/catalogPagination.test.js`
+- `test/catalogSanitizer.test.js`
 - `test/contentUpdateWatcher.test.js`
 - `test/creatorRegistryService.test.js`
 - `test/etag.test.js`
@@ -192,10 +198,12 @@
 - `test/itemWatcher.test.js`
 - `test/marketplaceFilters.test.js`
 - `test/marketplaceSearchService.test.js`
-- `test/marketplaceTokens.test.js`
 - `test/pagination.test.js`
 - `test/playfabSession.test.js`
+- `test/playfabUpstreamGuard.test.js`
+- `test/runtimeValidation.test.js`
 - `test/salesWatcher.test.js`
+- `test/sessionController.test.js`
 - `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
 - `test/versionUpdateService.test.js`

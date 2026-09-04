@@ -16,6 +16,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | POST | `/login` | Auth | Login to receive a JWT | Public |
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Get statistics for a creator | BearerAuth |
 | GET | `/marketplace/all/{alias}` | Marketplace | Get all marketplace items | BearerAuth |
+| GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Get item availability and store matrix | BearerAuth |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Compare items of a creator across titles | BearerAuth |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
@@ -25,7 +26,6 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/latest/{alias}` | Marketplace | Get latest marketplace items | BearerAuth |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Get Marketplace Pass items | BearerAuth |
 | GET | `/marketplace/mc-token` | Marketplace | Get MC token | Public |
-| POST | `/marketplace/player/search/{alias}` | Marketplace | Search the player marketplace with entity tokens | BearerAuth |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Get popular items | BearerAuth |
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Get Realms Plus items | BearerAuth |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Get recommended items | BearerAuth |
@@ -43,7 +43,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/search/suggest/{alias}` | Marketplace | Marketplace search suggestions | BearerAuth |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Get a summary of items | BearerAuth |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Get items by tag | BearerAuth |
-| GET | `/session/{alias}` | Session | Get a PlayFab session for a title alias | BearerAuth |
+| GET | `/session/{alias}` | Session | Get PlayFab authentication status for a title alias | BearerAuth |
 | GET | `/titles` | Titles | List all titles | BearerAuth |
 | POST | `/titles` | Titles | Create a title | BearerAuth |
 | DELETE | `/titles/{alias}` | Titles | Delete a title | BearerAuth |
@@ -78,6 +78,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | POST | `/login` | Auth | Public | Login to receive a JWT |
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Bearer JWT | Get statistics for a creator |
 | GET | `/marketplace/all/{alias}` | Marketplace | Bearer JWT | Get all marketplace items |
+| GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item availability and store matrix |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Bearer JWT | Compare items of a creator across titles |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
@@ -87,7 +88,6 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
 | GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |
-| POST | `/marketplace/player/search/{alias}` | Marketplace | Bearer JWT | Search the player marketplace with entity tokens |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Bearer JWT | Get popular items |
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |
@@ -105,7 +105,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/search/suggest/{alias}` | Marketplace | Bearer JWT | Marketplace search suggestions |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Bearer JWT | Get a summary of items |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Bearer JWT | Get items by tag |
-| GET | `/session/{alias}` | Session | Bearer JWT | Get a PlayFab session for a title alias |
+| GET | `/session/{alias}` | Session | Bearer JWT | Get PlayFab authentication status for a title alias |
 | GET | `/titles` | Titles | Bearer JWT | List all titles |
 | POST | `/titles` | Titles | Bearer JWT | Create a title |
 | DELETE | `/titles/{alias}` | Titles | Bearer JWT | Delete a title |
@@ -204,6 +204,17 @@ Get all marketplace items
 | Request body | - |
 | Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
+### GET /marketplace/availability/{alias}/{itemId}
+
+Get item availability and store matrix
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required)<br>`itemId` (path, required) |
+| Request body | - |
+| Responses | `200` OK `object`<br>`404` Item not found `Error` |
+
 ### GET /marketplace/compare/{creatorName}
 
 Compare items of a creator across titles
@@ -222,7 +233,7 @@ Get item details by id
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`itemId` (path, required) |
+| Parameters | `alias` (path, required)<br>`itemId` (path, required)<br>`fresh` (query) |
 | Request body | - |
 | Responses | `200` OK `Item`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
@@ -302,17 +313,6 @@ Get MC token
 | Parameters | - |
 | Request body | - |
 | Responses | `200` OK `object`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
-
-### POST /marketplace/player/search/{alias}
-
-Search the player marketplace with entity tokens
-
-| Property | Value |
-| --- | --- |
-| Authentication | Bearer JWT |
-| Parameters | `alias` (path, required) |
-| Request body | `object` |
-| Responses | `200` OK `array`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
 ### GET /marketplace/popular/{alias}
 
@@ -505,7 +505,7 @@ Get items by tag
 
 ### GET /session/{alias}
 
-Get a PlayFab session for a title alias
+Get PlayFab authentication status for a title alias
 
 | Property | Value |
 | --- | --- |

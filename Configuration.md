@@ -39,7 +39,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `CREATORNAME_MODE` | `src/services/creatorRegistryService.js` |
 | `CSRF_COOKIE_NAME` | `src/config/catalogBridge.js` |
 | `DATA_CACHE_MAX` | `src/config/cache.js` |
-| `DATA_TTL_MS` | `src/config/cache.js` |
+| `DATA_TTL_MS` | `src/config/cache.js`<br>`src/controllers/marketplace/availabilityController.js`<br>`src/services/availabilityService.js` |
 | `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `DETAILS_TTL_MS` | `src/controllers/marketplace/detailsController.js` |
 | `ENABLE_CONTENT_UPDATE_WATCHER` | `src/controllers/healthController.js`<br>`src/index.js` |
@@ -107,7 +107,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `MULTILANG_ENRICH_BATCH` | `src/services/marketplaceService.js` |
 | `MULTILANG_ENRICH_CONCURRENCY` | `src/services/marketplaceService.js` |
 | `NODE_ENV` | `src/config/catalogBridge.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
-| `OS` | `src/controllers/healthController.js`<br>`src/controllers/sessionController.js`<br>`src/services/advancedSearchService.js`<br>`src/services/contentUpdateWatcher.js`<br>`src/services/featuredServersService.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceSearchService.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `OS` | `src/controllers/healthController.js`<br>`src/controllers/sessionController.js`<br>`src/services/advancedSearchService.js`<br>`src/services/availabilityService.js`<br>`src/services/contentUpdateWatcher.js`<br>`src/services/featuredServersService.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceSearchService.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `PLAYFAB_CATALOG_BEARER_TOKEN` | `src/config/catalogBridge.js` |
 | `PORT` | `src/config/swagger.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
 | `PRICE_WATCH_INTERVAL_MS` | `src/services/priceWatcher.js` |
@@ -127,7 +127,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `SSE_HEARTBEAT_MS` | `src/services/sseHub.js` |
 | `SSE_MAX_CLIENTS` | `src/services/sseHub.js` |
 | `SSE_MAX_CLIENTS_PER_IDENTITY` | `src/services/sseHub.js` |
-| `STORE_CONCURRENCY` | `src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js` |
+| `STORE_CONCURRENCY` | `src/services/availabilityService.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js` |
 | `STORE_MAX_FOR_PRICE_ENRICH` | `src/services/marketplaceService.js` |
 | `STORE_PRICE_TTL_MS` | `src/services/marketplaceService.js` |
 | `SUBSCRIPTION_WATCH_INTERVAL_MS` | `src/services/subscriptionWatcher.js` |

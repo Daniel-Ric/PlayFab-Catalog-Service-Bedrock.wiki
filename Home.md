@@ -37,12 +37,12 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | --- | --- | --- |
 | Routes | `src/routes` | 30 |
 | Controllers | `src/controllers` | 27 |
-| Services | `src/services` | 20 |
+| Services | `src/services` | 22 |
 | Middleware | `src/middleware` | 4 |
 | Utilities | `src/utils` | 16 |
 | OpenAPI path files | `src/docs/paths` | 31 |
 | OpenAPI schema files | `src/docs/schemas` | 17 |
-| Tests | `test` | 19 |
+| Tests | `test` | 24 |
 
 ## API Groups
 
@@ -67,6 +67,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | POST | `/login` | Auth | Login to receive a JWT | Public |
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Get statistics for a creator | BearerAuth |
 | GET | `/marketplace/all/{alias}` | Marketplace | Get all marketplace items | BearerAuth |
+| GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Get item availability and store matrix | BearerAuth |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Compare items of a creator across titles | BearerAuth |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
@@ -76,7 +77,6 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/latest/{alias}` | Marketplace | Get latest marketplace items | BearerAuth |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Get Marketplace Pass items | BearerAuth |
 | GET | `/marketplace/mc-token` | Marketplace | Get MC token | Public |
-| POST | `/marketplace/player/search/{alias}` | Marketplace | Search the player marketplace with entity tokens | BearerAuth |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Get popular items | BearerAuth |
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Get Realms Plus items | BearerAuth |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Get recommended items | BearerAuth |
@@ -94,7 +94,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/search/suggest/{alias}` | Marketplace | Marketplace search suggestions | BearerAuth |
 | GET | `/marketplace/summary/{alias}` | Marketplace | Get a summary of items | BearerAuth |
 | GET | `/marketplace/tag/{alias}/{tag}` | Marketplace | Get items by tag | BearerAuth |
-| GET | `/session/{alias}` | Session | Get a PlayFab session for a title alias | BearerAuth |
+| GET | `/session/{alias}` | Session | Get PlayFab authentication status for a title alias | BearerAuth |
 | GET | `/titles` | Titles | List all titles | BearerAuth |
 | POST | `/titles` | Titles | Create a title | BearerAuth |
 | DELETE | `/titles/{alias}` | Titles | Delete a title | BearerAuth |
