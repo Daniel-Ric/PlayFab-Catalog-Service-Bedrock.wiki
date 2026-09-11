@@ -76,6 +76,7 @@
 - `src/services/creatorPartnerWatcher.js`
 - `src/services/creatorRegistryService.js`
 - `src/services/eventBus.js`
+- `src/services/eventJournal.js`
 - `src/services/featuredContentWatcher.js`
 - `src/services/featuredPersonaService.js`
 - `src/services/featuredServersService.js`
@@ -115,6 +116,7 @@
 - `src/utils/projectors.js`
 - `src/utils/storage.js`
 - `src/utils/titles.js`
+- `src/utils/watcherCursor.js`
 - `src/utils/watcherRun.js`
 - `src/utils/webhookTarget.js`
 
@@ -198,6 +200,7 @@
 - `test/itemWatcher.test.js`
 - `test/marketplaceFilters.test.js`
 - `test/marketplaceSearchService.test.js`
+- `test/notificationReliability.test.js`
 - `test/pagination.test.js`
 - `test/playfabSession.test.js`
 - `test/playfabUpstreamGuard.test.js`

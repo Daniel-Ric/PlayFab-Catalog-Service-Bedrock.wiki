@@ -139,7 +139,7 @@ Events stream (SSE)
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `events` (query)<br>`creatorName` (query)<br>`heartbeatMs` (query) |
+| Parameters | `Last-Event-ID` (header)<br>`events` (query)<br>`creatorName` (query)<br>`heartbeatMs` (query) |
 | Request body | - |
 | Responses | `200` Server-Sent Events stream `string`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
 

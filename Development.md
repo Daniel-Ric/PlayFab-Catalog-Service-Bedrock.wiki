@@ -34,6 +34,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/itemWatcher.test.js` | 23 | Item watcher change classification |
 | `test/marketplaceFilters.test.js` | 26 | Advanced marketplace filter building |
 | `test/marketplaceSearchService.test.js` | 10 | Project behavior |
+| `test/notificationReliability.test.js` | 10 | Project behavior |
 | `test/pagination.test.js` | 2 | Project behavior |
 | `test/playfabSession.test.js` | 7 | Project behavior |
 | `test/playfabUpstreamGuard.test.js` | 3 | Project behavior |
