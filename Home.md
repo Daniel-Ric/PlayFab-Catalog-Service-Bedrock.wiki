@@ -35,14 +35,14 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 
 | Area | Directory | Files |
 | --- | --- | --- |
-| Routes | `src/routes` | 30 |
+| Routes | `src/routes` | 31 |
 | Controllers | `src/controllers` | 27 |
-| Services | `src/services` | 23 |
+| Services | `src/services` | 28 |
 | Middleware | `src/middleware` | 4 |
 | Utilities | `src/utils` | 17 |
-| OpenAPI path files | `src/docs/paths` | 31 |
-| OpenAPI schema files | `src/docs/schemas` | 17 |
-| Tests | `test` | 25 |
+| OpenAPI path files | `src/docs/paths` | 32 |
+| OpenAPI schema files | `src/docs/schemas` | 18 |
+| Tests | `test` | 29 |
 
 ## API Groups
 
@@ -53,7 +53,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 29 | `GET`, `POST` | 1 public |
+| Marketplace | 33 | `GET`, `POST` | 5 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -68,12 +68,16 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Get statistics for a creator | BearerAuth |
 | GET | `/marketplace/all/{alias}` | Marketplace | Get all marketplace items | BearerAuth |
 | GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Get item availability and store matrix | BearerAuth |
+| GET | `/marketplace/browse` | Marketplace | Browse a complete persistent catalog snapshot | Public |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Compare items of a creator across titles | BearerAuth |
+| GET | `/marketplace/coverage` | Marketplace | Persistent catalog import progress and last error | Public |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
 | GET | `/marketplace/featured-servers` | Marketplace | Get featured servers | BearerAuth |
 | GET | `/marketplace/free/{alias}` | Marketplace | Get free items | BearerAuth |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Get item by friendly id | BearerAuth |
+| GET | `/marketplace/home` | Marketplace | Bounded discovery blocks from the local catalog index | Public |
+| GET | `/marketplace/index-stats` | Marketplace | Separate offer, persona, raw and archive counts | Public |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Get latest marketplace items | BearerAuth |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Get Marketplace Pass items | BearerAuth |
 | GET | `/marketplace/mc-token` | Marketplace | Get MC token | Public |

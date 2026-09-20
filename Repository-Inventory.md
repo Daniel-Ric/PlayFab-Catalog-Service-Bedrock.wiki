@@ -12,6 +12,7 @@
 - `src/routes/health.js`
 - `src/routes/marketplace/all.js`
 - `src/routes/marketplace/availability.js`
+- `src/routes/marketplace/catalog-index.js`
 - `src/routes/marketplace/compare.js`
 - `src/routes/marketplace/dateQuery.js`
 - `src/routes/marketplace/details.js`
@@ -72,6 +73,10 @@
 - `src/services/advancedSearchService.js`
 - `src/services/availabilityService.js`
 - `src/services/catalogBridgeService.js`
+- `src/services/catalogIndexStore.js`
+- `src/services/catalogLockRecovery.js`
+- `src/services/catalogOfferIndex.js`
+- `src/services/catalogPartitionScanner.js`
 - `src/services/contentUpdateWatcher.js`
 - `src/services/creatorPartnerWatcher.js`
 - `src/services/creatorRegistryService.js`
@@ -86,6 +91,7 @@
 - `src/services/playfabUpstreamGuard.js`
 - `src/services/priceWatcher.js`
 - `src/services/salesWatcher.js`
+- `src/services/sharedUpstreamBudget.js`
 - `src/services/sseHub.js`
 - `src/services/subscriptionWatcher.js`
 - `src/services/trendingWatcher.js`
@@ -134,6 +140,7 @@
 ### OpenAPI Paths
 
 - `src/docs/paths/auth.login.yaml`
+- `src/docs/paths/catalog-index.yaml`
 - `src/docs/paths/creators.yml`
 - `src/docs/paths/events.stream.yaml`
 - `src/docs/paths/health.yaml`
@@ -169,6 +176,7 @@
 
 - `src/docs/schemas/AdvancedSearchRequest.yaml`
 - `src/docs/schemas/AdvancedSearchResponse.yaml`
+- `src/docs/schemas/CatalogCoverage.yaml`
 - `src/docs/schemas/Creator.yml`
 - `src/docs/schemas/Error.yml`
 - `src/docs/schemas/FeaturedPersona.yml`
@@ -187,9 +195,12 @@
 
 ### Tests
 
+- `test/advancedCursorCoverage.test.js`
 - `test/availabilityService.test.js`
 - `test/cacheMetrics.test.js`
 - `test/catalogBridge.test.js`
+- `test/catalogIndex.test.js`
+- `test/catalogIndexHttp.test.js`
 - `test/catalogPagination.test.js`
 - `test/catalogSanitizer.test.js`
 - `test/contentUpdateWatcher.test.js`
@@ -207,6 +218,7 @@
 - `test/runtimeValidation.test.js`
 - `test/salesWatcher.test.js`
 - `test/sessionController.test.js`
+- `test/sharedUpstreamBudget.test.js`
 - `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
 - `test/versionUpdateService.test.js`

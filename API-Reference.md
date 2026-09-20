@@ -17,12 +17,16 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Get statistics for a creator | BearerAuth |
 | GET | `/marketplace/all/{alias}` | Marketplace | Get all marketplace items | BearerAuth |
 | GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Get item availability and store matrix | BearerAuth |
+| GET | `/marketplace/browse` | Marketplace | Browse a complete persistent catalog snapshot | Public |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Compare items of a creator across titles | BearerAuth |
+| GET | `/marketplace/coverage` | Marketplace | Persistent catalog import progress and last error | Public |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
 | GET | `/marketplace/featured-servers` | Marketplace | Get featured servers | BearerAuth |
 | GET | `/marketplace/free/{alias}` | Marketplace | Get free items | BearerAuth |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Get item by friendly id | BearerAuth |
+| GET | `/marketplace/home` | Marketplace | Bounded discovery blocks from the local catalog index | Public |
+| GET | `/marketplace/index-stats` | Marketplace | Separate offer, persona, raw and archive counts | Public |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Get latest marketplace items | BearerAuth |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Get Marketplace Pass items | BearerAuth |
 | GET | `/marketplace/mc-token` | Marketplace | Get MC token | Public |
@@ -64,7 +68,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 29 | `GET`, `POST` | 1 public |
+| Marketplace | 33 | `GET`, `POST` | 5 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -79,12 +83,16 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Bearer JWT | Get statistics for a creator |
 | GET | `/marketplace/all/{alias}` | Marketplace | Bearer JWT | Get all marketplace items |
 | GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item availability and store matrix |
+| GET | `/marketplace/browse` | Marketplace | Public | Browse a complete persistent catalog snapshot |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Bearer JWT | Compare items of a creator across titles |
+| GET | `/marketplace/coverage` | Marketplace | Public | Persistent catalog import progress and last error |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
 | GET | `/marketplace/featured-servers` | Marketplace | Bearer JWT | Get featured servers |
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
+| GET | `/marketplace/home` | Marketplace | Public | Bounded discovery blocks from the local catalog index |
+| GET | `/marketplace/index-stats` | Marketplace | Public | Separate offer, persona, raw and archive counts |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
 | GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |
@@ -215,6 +223,17 @@ Get item availability and store matrix
 | Request body | - |
 | Responses | `200` OK `object`<br>`404` Item not found `Error` |
 
+### GET /marketplace/browse
+
+Browse a complete persistent catalog snapshot
+
+| Property | Value |
+| --- | --- |
+| Authentication | Public |
+| Parameters | `limit` (query)<br>`cursor` (query)<br>`scope` (query)<br>`category` (query)<br>`creator` (query)<br>`q` (query) |
+| Request body | - |
+| Responses | `200` Items<br>`400` Invalid query or cursor<br>`409` Snapshot changed |
+
 ### GET /marketplace/compare/{creatorName}
 
 Compare items of a creator across titles
@@ -225,6 +244,17 @@ Compare items of a creator across titles
 | Parameters | `creatorName` (path, required)<br>`full` (query)<br>`enrich` (query)<br>`refs` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query) |
 | Request body | - |
 | Responses | `200` OK `object`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Creator not found `Error`<br>`500` Server error `Error` |
+
+### GET /marketplace/coverage
+
+Persistent catalog import progress and last error
+
+| Property | Value |
+| --- | --- |
+| Authentication | Public |
+| Parameters | - |
+| Request body | - |
+| Responses | `200` Snapshot age |
 
 ### GET /marketplace/details/{alias}/{itemId}
 
@@ -280,6 +310,28 @@ Get item by friendly id
 | Parameters | `alias` (path, required)<br>`friendlyId` (path, required) |
 | Request body | - |
 | Responses | `200` OK `Item`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
+
+### GET /marketplace/home
+
+Bounded discovery blocks from the local catalog index
+
+| Property | Value |
+| --- | --- |
+| Authentication | Public |
+| Parameters | - |
+| Request body | - |
+| Responses | `200` At most 12 cards in each of six blocks plus coverage |
+
+### GET /marketplace/index-stats
+
+Separate offer, persona, raw and archive counts
+
+| Property | Value |
+| --- | --- |
+| Authentication | Public |
+| Parameters | - |
+| Request body | - |
+| Responses | `200` Scope and category counts plus coverage |
 
 ### GET /marketplace/latest/{alias}
 

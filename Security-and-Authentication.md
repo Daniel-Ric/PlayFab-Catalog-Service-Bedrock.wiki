@@ -19,12 +19,16 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Bearer JWT | Get statistics for a creator |
 | GET | `/marketplace/all/{alias}` | Marketplace | Bearer JWT | Get all marketplace items |
 | GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item availability and store matrix |
+| GET | `/marketplace/browse` | Marketplace | Public | Browse a complete persistent catalog snapshot |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Bearer JWT | Compare items of a creator across titles |
+| GET | `/marketplace/coverage` | Marketplace | Public | Persistent catalog import progress and last error |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
 | GET | `/marketplace/featured-servers` | Marketplace | Bearer JWT | Get featured servers |
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
+| GET | `/marketplace/home` | Marketplace | Public | Bounded discovery blocks from the local catalog index |
+| GET | `/marketplace/index-stats` | Marketplace | Public | Separate offer, persona, raw and archive counts |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
 | GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |

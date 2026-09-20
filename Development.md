@@ -21,9 +21,12 @@ The test files under `test` cover marketplace token and filter utilities, event 
 
 | Test File | Cases | Coverage Area |
 | --- | --- | --- |
+| `test/advancedCursorCoverage.test.js` | 2 | Project behavior |
 | `test/availabilityService.test.js` | 3 | Project behavior |
 | `test/cacheMetrics.test.js` | 2 | Project behavior |
 | `test/catalogBridge.test.js` | 10 | Project behavior |
+| `test/catalogIndex.test.js` | 13 | Project behavior |
+| `test/catalogIndexHttp.test.js` | 1 | Project behavior |
 | `test/catalogPagination.test.js` | 6 | Project behavior |
 | `test/catalogSanitizer.test.js` | 5 | Project behavior |
 | `test/contentUpdateWatcher.test.js` | 8 | Project behavior |
@@ -35,12 +38,13 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/marketplaceFilters.test.js` | 26 | Advanced marketplace filter building |
 | `test/marketplaceSearchService.test.js` | 10 | Project behavior |
 | `test/notificationReliability.test.js` | 10 | Project behavior |
-| `test/pagination.test.js` | 2 | Project behavior |
+| `test/pagination.test.js` | 3 | Project behavior |
 | `test/playfabSession.test.js` | 7 | Project behavior |
 | `test/playfabUpstreamGuard.test.js` | 3 | Project behavior |
 | `test/runtimeValidation.test.js` | 4 | Project behavior |
 | `test/salesWatcher.test.js` | 3 | Project behavior |
 | `test/sessionController.test.js` | 2 | Project behavior |
+| `test/sharedUpstreamBudget.test.js` | 1 | Project behavior |
 | `test/subscriptionWatcher.test.js` | 10 | Project behavior |
 | `test/titles.test.js` | 2 | Title alias resolution and title data behavior |
 | `test/versionUpdateService.test.js` | 7 | Project behavior |

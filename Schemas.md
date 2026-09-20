@@ -11,7 +11,8 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | Schema | Type | Required Fields | Properties |
 | --- | --- | --- | --- |
 | `AdvancedSearchRequest` | object | - | `mode`, `language`, `select`, `store`, `storeId`, `storeAlternateId`, `storeAlternateIdType`, `count`, `cursorPages`, `continuationToken`, `query`, `filters`, `sort` |
-| `AdvancedSearchResponse` | object | - | `items`, `meta`, `facets` |
+| `AdvancedSearchResponse` | object | - | `coverage`, `items`, `meta`, `facets` |
+| `CatalogCoverage` | object | - | `status`, `reason`, `total`, `totalIsExact`, `snapshotId`, `updatedAt` |
 | `Creator` | object | `creatorName`, `displayName` | `creatorName`, `displayName` |
 | `Error` | object | `error` | `error` |
 | `FeaturedPersona` | object | - | - |
@@ -30,8 +31,8 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `MarketplaceSearchStoreRef` | object | - | `id`, `Id`, `alternateId`, `AlternateId` |
 | `MarketplaceSearchSuggestion` | object | - | `type`, `value`, `itemId`, `friendlyId`, `thumbnail`, `creatorName`, `score` |
 | `MarketplaceSearchSuggestionsResponse` | object | - | `suggestions`, `groups`, `meta` |
-| `PaginatedItems` | object | - | `items`, `meta` |
-| `PaginationMeta` | object | - | `total`, `page`, `pageSize`, `skip`, `limit`, `hasNext`, `nextPage`, `start`, `end` |
+| `PaginatedItems` | object | - | `coverage`, `items`, `meta` |
+| `PaginationMeta` | object | - | `total`, `rawTotal`, `totalIsExact`, `page`, `pageSize`, `skip`, `limit`, `hasNext`, `nextPage`, `start`, `end` |
 | `PriceAmount` | object | `currencyId`, `amount` | `currencyId`, `amount` |
 | `Sale` | object | `id`, `items` | `id`, `catalogVersion`, `title`, `description`, `startDate`, `endDate`, `discountPercent`, `virtualCurrencyPrices`, `realCurrencyPrices`, `tags`, `platforms`, `items` |
 | `SaleEvent` | object | - | `ts`, `stores`, `count`, `totalItems`, `itemsPerCreator`, `sales`, `items`, `changes` |
