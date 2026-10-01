@@ -230,7 +230,7 @@ Browse a complete persistent catalog snapshot
 | Property | Value |
 | --- | --- |
 | Authentication | Public |
-| Parameters | `limit` (query)<br>`cursor` (query)<br>`scope` (query)<br>`category` (query)<br>`creator` (query)<br>`q` (query) |
+| Parameters | `limit` (query)<br>`cursor` (query)<br>`scope` (query)<br>`category` (query)<br>`creator` (query)<br>`q` (query)<br>`pieceType` (query)<br>`excludePieceTypes` (query) |
 | Request body | - |
 | Responses | `200` Items<br>`400` Invalid query or cursor<br>`409` Snapshot changed |
 

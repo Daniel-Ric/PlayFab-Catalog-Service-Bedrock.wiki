@@ -21,11 +21,11 @@ The test files under `test` cover marketplace token and filter utilities, event 
 
 | Test File | Cases | Coverage Area |
 | --- | --- | --- |
-| `test/advancedCursorCoverage.test.js` | 2 | Project behavior |
+| `test/advancedCursorCoverage.test.js` | 4 | Project behavior |
 | `test/availabilityService.test.js` | 3 | Project behavior |
 | `test/cacheMetrics.test.js` | 2 | Project behavior |
-| `test/catalogBridge.test.js` | 10 | Project behavior |
-| `test/catalogIndex.test.js` | 13 | Project behavior |
+| `test/catalogBridge.test.js` | 15 | Project behavior |
+| `test/catalogIndex.test.js` | 14 | Project behavior |
 | `test/catalogIndexHttp.test.js` | 1 | Project behavior |
 | `test/catalogPagination.test.js` | 6 | Project behavior |
 | `test/catalogSanitizer.test.js` | 5 | Project behavior |
@@ -37,7 +37,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/itemWatcher.test.js` | 23 | Item watcher change classification |
 | `test/marketplaceFilters.test.js` | 26 | Advanced marketplace filter building |
 | `test/marketplaceSearchService.test.js` | 10 | Project behavior |
-| `test/notificationReliability.test.js` | 10 | Project behavior |
+| `test/notificationReliability.test.js` | 11 | Project behavior |
 | `test/pagination.test.js` | 3 | Project behavior |
 | `test/playfabSession.test.js` | 7 | Project behavior |
 | `test/playfabUpstreamGuard.test.js` | 3 | Project behavior |
@@ -73,10 +73,10 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `axios` | `^1.20.0` |
 | `body-parser` | `^2.3.0` |
 | `bottleneck` | `^2.19.5` |
-| `chalk` | `^6.0.0` |
+| `chalk` | `^6.0.1` |
 | `compression` | `^1.8.2` |
 | `cors` | `^2.8.5` |
-| `dotenv` | `^17.2.3` |
+| `dotenv` | `^18.0.4` |
 | `express` | `^5.1.0` |
 | `express-openapi-validator` | `^5.5.8` |
 | `express-rate-limit` | `^8.7.0` |
@@ -85,10 +85,10 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `helmet` | `^8.3.0` |
 | `inquirer` | `^14.2.2` |
 | `jsonwebtoken` | `^9.0.2` |
-| `lru-cache` | `^11.5.2` |
+| `lru-cache` | `^11.5.3` |
 | `node-cache` | `^5.1.2` |
 | `prompts` | `^2.4.2` |
 | `swagger-ui-express` | `^5.0.1` |
-| `undici` | `^8.10.2` |
+| `undici` | `^8.11.2` |
 | `winston` | `^3.17.0` |
 | `yamljs` | `^0.3.0` |
