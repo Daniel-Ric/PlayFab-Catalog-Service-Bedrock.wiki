@@ -13,7 +13,7 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `AdvancedSearchRequest` | object | - | `mode`, `language`, `select`, `store`, `storeId`, `storeAlternateId`, `storeAlternateIdType`, `count`, `cursorPages`, `continuationToken`, `query`, `filters`, `sort` |
 | `AdvancedSearchResponse` | object | - | `coverage`, `items`, `meta`, `facets` |
 | `CatalogCoverage` | object | - | `status`, `reason`, `total`, `totalIsExact`, `snapshotId`, `updatedAt` |
-| `Creator` | object | `creatorName`, `displayName` | `creatorName`, `displayName` |
+| `Creator` | object | `creatorName`, `displayName`, `imageUrl` | `creatorName`, `displayName`, `imageUrl` |
 | `Error` | object | `error` | `error` |
 | `FeaturedPersona` | object | - | - |
 | `FeaturedServer` | object | - | `count`, `items` |
