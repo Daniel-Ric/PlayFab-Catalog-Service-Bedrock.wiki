@@ -215,6 +215,7 @@
 - `test/pagination.test.js`
 - `test/playfabSession.test.js`
 - `test/playfabUpstreamGuard.test.js`
+- `test/proxyTrust.test.js`
 - `test/runtimeValidation.test.js`
 - `test/salesWatcher.test.js`
 - `test/sessionController.test.js`

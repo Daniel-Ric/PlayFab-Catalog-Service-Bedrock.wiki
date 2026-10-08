@@ -41,6 +41,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/pagination.test.js` | 3 | Project behavior |
 | `test/playfabSession.test.js` | 7 | Project behavior |
 | `test/playfabUpstreamGuard.test.js` | 3 | Project behavior |
+| `test/proxyTrust.test.js` | 3 | Project behavior |
 | `test/runtimeValidation.test.js` | 4 | Project behavior |
 | `test/salesWatcher.test.js` | 3 | Project behavior |
 | `test/sessionController.test.js` | 2 | Project behavior |
