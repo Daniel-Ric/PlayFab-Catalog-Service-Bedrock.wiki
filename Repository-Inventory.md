@@ -77,6 +77,7 @@
 - `src/services/catalogLockRecovery.js`
 - `src/services/catalogOfferIndex.js`
 - `src/services/catalogPartitionScanner.js`
+- `src/services/contentBinaryEvidence.js`
 - `src/services/contentUpdateWatcher.js`
 - `src/services/creatorPartnerWatcher.js`
 - `src/services/creatorRegistryService.js`
