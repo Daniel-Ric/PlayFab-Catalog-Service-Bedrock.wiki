@@ -20,6 +20,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/browse` | Marketplace | Browse a complete persistent catalog snapshot | Public |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Compare items of a creator across titles | BearerAuth |
 | GET | `/marketplace/coverage` | Marketplace | Persistent catalog import progress and last error | Public |
+| GET | `/marketplace/creator-pages/{alias}` | Marketplace | Get creator pages | BearerAuth |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
 | GET | `/marketplace/featured-servers` | Marketplace | Get featured servers | BearerAuth |
@@ -68,7 +69,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 33 | `GET`, `POST` | 5 public |
+| Marketplace | 34 | `GET`, `POST` | 5 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -86,6 +87,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/browse` | Marketplace | Public | Browse a complete persistent catalog snapshot |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Bearer JWT | Compare items of a creator across titles |
 | GET | `/marketplace/coverage` | Marketplace | Public | Persistent catalog import progress and last error |
+| GET | `/marketplace/creator-pages/{alias}` | Marketplace | Bearer JWT | Get creator pages |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
 | GET | `/marketplace/featured-servers` | Marketplace | Bearer JWT | Get featured servers |
@@ -255,6 +257,17 @@ Persistent catalog import progress and last error
 | Parameters | - |
 | Request body | - |
 | Responses | `200` Snapshot age, open partitions and sync outcome |
+
+### GET /marketplace/creator-pages/{alias}
+
+Get creator pages
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `alias` (path, required)<br>`creatorName` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Request body | - |
+| Responses | `200` Array of creator page manifests, or items and meta when pagination is requested. `array` or `object`<br>`304` Not modified (If-None-Match matches ETag).<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Alias or creator not found `Error`<br>`500` Server error `Error`<br>`502` Incomplete or malformed upstream catalog response, including repeated continuation tokens. `Error` |
 
 ### GET /marketplace/details/{alias}/{itemId}
 

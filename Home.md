@@ -35,12 +35,12 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 
 | Area | Directory | Files |
 | --- | --- | --- |
-| Routes | `src/routes` | 31 |
-| Controllers | `src/controllers` | 27 |
-| Services | `src/services` | 30 |
+| Routes | `src/routes` | 32 |
+| Controllers | `src/controllers` | 28 |
+| Services | `src/services` | 31 |
 | Middleware | `src/middleware` | 4 |
 | Utilities | `src/utils` | 20 |
-| OpenAPI path files | `src/docs/paths` | 32 |
+| OpenAPI path files | `src/docs/paths` | 33 |
 | OpenAPI schema files | `src/docs/schemas` | 18 |
 | Tests | `test` | 30 |
 
@@ -53,7 +53,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 33 | `GET`, `POST` | 5 public |
+| Marketplace | 34 | `GET`, `POST` | 5 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -71,6 +71,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/browse` | Marketplace | Browse a complete persistent catalog snapshot | Public |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Compare items of a creator across titles | BearerAuth |
 | GET | `/marketplace/coverage` | Marketplace | Persistent catalog import progress and last error | Public |
+| GET | `/marketplace/creator-pages/{alias}` | Marketplace | Get creator pages | BearerAuth |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
 | GET | `/marketplace/featured-servers` | Marketplace | Get featured servers | BearerAuth |

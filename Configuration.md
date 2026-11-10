@@ -111,7 +111,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `MULTILANG_ENRICH_BATCH` | `src/services/marketplaceService.js` |
 | `MULTILANG_ENRICH_CONCURRENCY` | `src/services/marketplaceService.js` |
 | `NODE_ENV` | `src/config/catalogBridge.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |
-| `OS` | `src/controllers/healthController.js`<br>`src/controllers/sessionController.js`<br>`src/services/advancedSearchService.js`<br>`src/services/availabilityService.js`<br>`src/services/catalogIndexStore.js`<br>`src/services/contentUpdateWatcher.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredServersService.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceSearchService.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
+| `OS` | `src/controllers/healthController.js`<br>`src/controllers/sessionController.js`<br>`src/services/advancedSearchService.js`<br>`src/services/availabilityService.js`<br>`src/services/catalogIndexStore.js`<br>`src/services/contentUpdateWatcher.js`<br>`src/services/creatorPagesService.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredServersService.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceSearchService.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `PLAYFAB_CATALOG_BEARER_TOKEN` | `src/config/catalogBridge.js` |
 | `PLAYFAB_SHARED_BUDGET_DIRECTORY` | `src/services/playfabUpstreamGuard.js` |
 | `PORT` | `src/config/swagger.js`<br>`src/controllers/healthController.js`<br>`src/index.js` |

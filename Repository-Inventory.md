@@ -14,6 +14,7 @@
 - `src/routes/marketplace/availability.js`
 - `src/routes/marketplace/catalog-index.js`
 - `src/routes/marketplace/compare.js`
+- `src/routes/marketplace/creator-pages.js`
 - `src/routes/marketplace/dateQuery.js`
 - `src/routes/marketplace/details.js`
 - `src/routes/marketplace/featured-persona.js`
@@ -46,6 +47,7 @@
 - `src/controllers/marketplace/allController.js`
 - `src/controllers/marketplace/availabilityController.js`
 - `src/controllers/marketplace/compareController.js`
+- `src/controllers/marketplace/creatorPagesController.js`
 - `src/controllers/marketplace/detailsController.js`
 - `src/controllers/marketplace/featuredPersonaController.js`
 - `src/controllers/marketplace/featuredServersController.js`
@@ -79,6 +81,7 @@
 - `src/services/catalogPartitionScanner.js`
 - `src/services/contentBinaryEvidence.js`
 - `src/services/contentUpdateWatcher.js`
+- `src/services/creatorPagesService.js`
 - `src/services/creatorPartnerWatcher.js`
 - `src/services/creatorRegistryService.js`
 - `src/services/eventBus.js`
@@ -156,6 +159,7 @@
 - `src/docs/paths/marketplace.all.yaml`
 - `src/docs/paths/marketplace.availability.yaml`
 - `src/docs/paths/marketplace.compare.yaml`
+- `src/docs/paths/marketplace.creator-pages.yaml`
 - `src/docs/paths/marketplace.details.yaml`
 - `src/docs/paths/marketplace.featured-persona.yaml`
 - `src/docs/paths/marketplace.featured-servers.yaml`
