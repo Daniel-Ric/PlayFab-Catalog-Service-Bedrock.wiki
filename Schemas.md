@@ -16,6 +16,7 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `Creator` | object | `creatorName`, `displayName`, `imageUrl` | `creatorName`, `displayName`, `imageUrl` |
 | `Error` | object | `error` | `error` |
 | `FeaturedPersona` | object | - | - |
+| `FeaturedPersonaCategories` | object | `categories` | `categories` |
 | `FeaturedServer` | object | - | `count`, `items` |
 | `Image` | object | `Id`, `Url` | `Id`, `Tag`, `Type`, `Url` |
 | `Item` | object | `Id`, `Images` | `Id`, `Title`, `StartDate`, `Images`, `DisplayProperties` |

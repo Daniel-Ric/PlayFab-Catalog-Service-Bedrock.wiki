@@ -232,7 +232,7 @@ Browse a complete persistent catalog snapshot
 | Authentication | Public |
 | Parameters | `limit` (query)<br>`cursor` (query)<br>`scope` (query)<br>`category` (query)<br>`creator` (query)<br>`q` (query)<br>`pieceType` (query)<br>`excludePieceTypes` (query) |
 | Request body | - |
-| Responses | `200` Items<br>`400` Invalid query or cursor<br>`409` Snapshot changed |
+| Responses | `200` Items, pagination, and explicit snapshot coverage<br>`400` Invalid query or cursor<br>`409` Snapshot changed |
 
 ### GET /marketplace/compare/{creatorName}
 
@@ -254,7 +254,7 @@ Persistent catalog import progress and last error
 | Authentication | Public |
 | Parameters | - |
 | Request body | - |
-| Responses | `200` Snapshot age |
+| Responses | `200` Snapshot age, open partitions and sync outcome |
 
 ### GET /marketplace/details/{alias}/{itemId}
 
@@ -274,9 +274,9 @@ Get featured persona items
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | - |
+| Parameters | `category` (query) |
 | Request body | - |
-| Responses | `200` OK `FeaturedPersona`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
+| Responses | `200` OK `FeaturedPersona` or `FeaturedPersonaCategories`<br>`304` The requested layout or category group matches the supplied ETag.<br>`400` Invalid category; allowed values are listed in the category parameter.<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error`<br>`503` Upstream layout unavailable; grouped requests fail rather than return incomplete categories. `Error` |
 
 ### GET /marketplace/featured-servers
 
