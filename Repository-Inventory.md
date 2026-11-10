@@ -83,6 +83,7 @@
 - `src/services/creatorRegistryService.js`
 - `src/services/eventBus.js`
 - `src/services/eventJournal.js`
+- `src/services/eventJournalWorker.js`
 - `src/services/featuredContentWatcher.js`
 - `src/services/featuredPersonaService.js`
 - `src/services/featuredServersService.js`
@@ -116,6 +117,7 @@
 - `src/utils/eventPayload.js`
 - `src/utils/filter.js`
 - `src/utils/hash.js`
+- `src/utils/journalRecords.js`
 - `src/utils/marketplaceFilters.js`
 - `src/utils/marketplaceSubscriptions.js`
 - `src/utils/pagination.js`
@@ -123,6 +125,7 @@
 - `src/utils/projectors.js`
 - `src/utils/retryAfter.js`
 - `src/utils/storage.js`
+- `src/utils/storageWorker.js`
 - `src/utils/titles.js`
 - `src/utils/watcherCursor.js`
 - `src/utils/watcherRun.js`
