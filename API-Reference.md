@@ -24,6 +24,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
 | GET | `/marketplace/featured-servers` | Marketplace | Get featured servers | BearerAuth |
+| GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Get structured server experience details | BearerAuth |
 | GET | `/marketplace/free/{alias}` | Marketplace | Get free items | BearerAuth |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Get item by friendly id | BearerAuth |
 | GET | `/marketplace/home` | Marketplace | Bounded discovery blocks from the local catalog index | Public |
@@ -69,7 +70,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 34 | `GET`, `POST` | 5 public |
+| Marketplace | 35 | `GET`, `POST` | 5 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -91,6 +92,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
 | GET | `/marketplace/featured-servers` | Marketplace | Bearer JWT | Get featured servers |
+| GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Bearer JWT | Get structured server experience details |
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
 | GET | `/marketplace/home` | Marketplace | Public | Bounded discovery blocks from the local catalog index |
@@ -300,7 +302,18 @@ Get featured servers
 | Authentication | Bearer JWT |
 | Parameters | - |
 | Request body | - |
-| Responses | `200` OK `FeaturedServer`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
+| Responses | `200` OK `FeaturedServer`<br>`304` Unchanged response for the supplied If-None-Match ETag.<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
+
+### GET /marketplace/featured-servers/{experienceId}
+
+Get structured server experience details
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `experienceId` (path, required) |
+| Request body | - |
+| Responses | `200` Structured server details. `FeaturedServerDetails`<br>`304` Unchanged response for the supplied If-None-Match ETag.<br>`400` Invalid experience UUID.<br>`401` Unauthorized.<br>`403` Forbidden.<br>`404` Experience or its detail page is not published on the current homepage.<br>`502` Layout service failure, invalid response or mismatched experience ID. |
 
 ### GET /marketplace/free/{alias}
 

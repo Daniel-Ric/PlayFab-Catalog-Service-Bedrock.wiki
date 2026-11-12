@@ -58,7 +58,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `FEATURED_CONTENT_WATCH_INTERVAL_MS` | `src/services/featuredContentWatcher.js` |
 | `FEATURED_CONTENT_WATCH_STATE_FILE` | `src/services/featuredContentWatcher.js` |
 | `FEATURED_PRIMARY_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
-| `FEATURED_SERVERS_TTL_MS` | `src/controllers/marketplace/featuredServersController.js` |
+| `FEATURED_SERVERS_TTL_MS` | `src/services/featuredServersService.js`<br>`src/services/serverScreenService.js` |
 | `FETCH_CONCURRENCY` | `src/services/advancedSearchService.js`<br>`src/services/marketplaceService.js` |
 | `FX_USD_PER_EUR` | `src/services/marketplaceService.js` |
 | `GITHUB_REPOSITORY` | `src/controllers/healthController.js` |
@@ -96,7 +96,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `MC_FEATURED_SELECT` | `src/services/featuredServersService.js` |
 | `MC_FEATURED_TOP` | `src/services/featuredServersService.js` |
 | `MC_LANGUAGE` | `src/services/featuredServersService.js` |
-| `MC_LANGUAGE_CODE` | `src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js` |
+| `MC_LANGUAGE_CODE` | `src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/services/serverScreenService.js` |
 | `MC_PERSONA_INVENTORY_VERSION` | `src/services/featuredPersonaService.js` |
 | `MC_PERSONA_LIST_VERSION` | `src/services/featuredPersonaService.js` |
 | `MC_PERSONA_PAGE` | `src/services/featuredPersonaService.js` |
@@ -154,7 +154,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `UPDATE_CHECK_REPOSITORY` | `src/controllers/healthController.js` |
 | `UPDATE_CHECK_STARTUP_LOG` | `src/controllers/healthController.js` |
 | `UPSTREAM_RESPONSE_CACHE_TTL_MS` | `src/utils/playfab.js` |
-| `UPSTREAM_TIMEOUT_MS` | `src/services/creatorRegistryService.js`<br>`src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/utils/playfab.js` |
+| `UPSTREAM_TIMEOUT_MS` | `src/services/creatorRegistryService.js`<br>`src/services/featuredPersonaService.js`<br>`src/services/featuredServersService.js`<br>`src/services/serverScreenService.js`<br>`src/utils/playfab.js` |
 | `VALIDATE_REQUESTS` | `src/index.js` |
 | `VALIDATE_RESPONSES` | `src/index.js` |
 | `WEBHOOK_CONCURRENCY` | `src/services/webhookDispatcher.js` |

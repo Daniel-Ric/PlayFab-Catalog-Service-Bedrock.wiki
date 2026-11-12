@@ -26,6 +26,7 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
 | GET | `/marketplace/featured-servers` | Marketplace | Bearer JWT | Get featured servers |
+| GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Bearer JWT | Get structured server experience details |
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
 | GET | `/marketplace/home` | Marketplace | Public | Bounded discovery blocks from the local catalog index |

@@ -17,7 +17,11 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `Error` | object | `error` | `error` |
 | `FeaturedPersona` | object | - | - |
 | `FeaturedPersonaCategories` | object | `categories` | `categories` |
-| `FeaturedServer` | object | - | `count`, `items` |
+| `FeaturedServer` | object | `data`, `enrichment` | `code`, `status`, `data`, `enrichment` |
+| `FeaturedServerDetails` | object | - | - |
+| `FeaturedServerDiscoveryItem` | object | - | `Id`, `Title`, `source`, `experience` |
+| `FeaturedServerExperience` | object | `id`, `title`, `description`, `creator`, `images`, `motds`, `sections`, `detailsUrl` | `id`, `title`, `description`, `creator`, `images`, `motds`, `sections`, `detailsUrl` |
+| `FeaturedServerImage` | object | `url`, `variants` | `url`, `variants` |
 | `Image` | object | `Id`, `Url` | `Id`, `Tag`, `Type`, `Url` |
 | `Item` | object | `Id`, `Images` | `Id`, `Title`, `StartDate`, `Images`, `DisplayProperties` |
 | `MarketplaceLocalizedSearchRequest` | object | - | - |

@@ -96,6 +96,7 @@
 - `src/services/playfabUpstreamGuard.js`
 - `src/services/priceWatcher.js`
 - `src/services/salesWatcher.js`
+- `src/services/serverScreenService.js`
 - `src/services/sharedUpstreamBudget.js`
 - `src/services/sseHub.js`
 - `src/services/subscriptionWatcher.js`
