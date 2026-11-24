@@ -114,6 +114,7 @@
 
 ### Utilities
 
+- `src/utils/availableCatalogItems.js`
 - `src/utils/cacheKey.js`
 - `src/utils/catalogSanitizer.js`
 - `src/utils/corsOrigins.js`
@@ -131,6 +132,7 @@
 - `src/utils/storage.js`
 - `src/utils/storageWorker.js`
 - `src/utils/titles.js`
+- `src/utils/visibleCatalogPage.js`
 - `src/utils/watcherCursor.js`
 - `src/utils/watcherRun.js`
 - `src/utils/webhookTarget.js`
