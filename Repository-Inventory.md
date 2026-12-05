@@ -17,6 +17,7 @@
 - `src/routes/marketplace/creator-pages.js`
 - `src/routes/marketplace/dateQuery.js`
 - `src/routes/marketplace/details.js`
+- `src/routes/marketplace/dev-comparison.js`
 - `src/routes/marketplace/featured-persona.js`
 - `src/routes/marketplace/featured-servers.js`
 - `src/routes/marketplace/free.js`
@@ -49,6 +50,7 @@
 - `src/controllers/marketplace/compareController.js`
 - `src/controllers/marketplace/creatorPagesController.js`
 - `src/controllers/marketplace/detailsController.js`
+- `src/controllers/marketplace/devComparisonController.js`
 - `src/controllers/marketplace/featuredPersonaController.js`
 - `src/controllers/marketplace/featuredServersController.js`
 - `src/controllers/marketplace/freeController.js`
@@ -84,6 +86,7 @@
 - `src/services/creatorPagesService.js`
 - `src/services/creatorPartnerWatcher.js`
 - `src/services/creatorRegistryService.js`
+- `src/services/devComparisonService.js`
 - `src/services/eventBus.js`
 - `src/services/eventJournal.js`
 - `src/services/eventJournalWorker.js`
