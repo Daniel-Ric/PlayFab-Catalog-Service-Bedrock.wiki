@@ -38,7 +38,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/itemWatcher.test.js` | 23 | Item watcher change classification |
 | `test/marketplaceFilters.test.js` | 26 | Advanced marketplace filter building |
 | `test/marketplaceSearchService.test.js` | 10 | Project behavior |
-| `test/notificationReliability.test.js` | 11 | Project behavior |
+| `test/notificationReliability.test.js` | 13 | Project behavior |
 | `test/pagination.test.js` | 3 | Project behavior |
 | `test/playfabSession.test.js` | 7 | Project behavior |
 | `test/playfabUpstreamGuard.test.js` | 3 | Project behavior |
@@ -87,6 +87,7 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `fast-json-stable-stringify` | `^2.1.0` |
 | `helmet` | `^8.3.0` |
 | `inquirer` | `^14.3.2` |
+| `js-yaml` | `^4.3.2` |
 | `jsonwebtoken` | `^9.0.2` |
 | `lru-cache` | `^11.5.4` |
 | `node-cache` | `^5.1.2` |
@@ -94,4 +95,3 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `swagger-ui-express` | `^5.0.1` |
 | `undici` | `^8.14.1` |
 | `winston` | `^3.17.0` |
-| `yamljs` | `^0.3.0` |
