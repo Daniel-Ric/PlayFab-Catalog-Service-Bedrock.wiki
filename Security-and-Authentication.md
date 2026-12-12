@@ -24,6 +24,7 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/coverage` | Marketplace | Public | Persistent catalog import progress and last error |
 | GET | `/marketplace/creator-pages/{alias}` | Marketplace | Bearer JWT | Get creator pages |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
+| GET | `/marketplace/dev-comparison` | Marketplace | Bearer JWT | Compare development and staging marketplace offers against production |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
 | GET | `/marketplace/featured-servers` | Marketplace | Bearer JWT | Get featured servers |
 | GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Bearer JWT | Get structured server experience details |

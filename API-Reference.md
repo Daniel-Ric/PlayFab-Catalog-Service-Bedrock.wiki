@@ -22,6 +22,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/coverage` | Marketplace | Persistent catalog import progress and last error | Public |
 | GET | `/marketplace/creator-pages/{alias}` | Marketplace | Get creator pages | BearerAuth |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
+| GET | `/marketplace/dev-comparison` | Marketplace | Compare development and staging marketplace offers against production | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
 | GET | `/marketplace/featured-servers` | Marketplace | Get featured servers | BearerAuth |
 | GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Get structured server experience details | BearerAuth |
@@ -70,7 +71,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 35 | `GET`, `POST` | 5 public |
+| Marketplace | 36 | `GET`, `POST` | 5 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -90,6 +91,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/coverage` | Marketplace | Public | Persistent catalog import progress and last error |
 | GET | `/marketplace/creator-pages/{alias}` | Marketplace | Bearer JWT | Get creator pages |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item details by id |
+| GET | `/marketplace/dev-comparison` | Marketplace | Bearer JWT | Compare development and staging marketplace offers against production |
 | GET | `/marketplace/featured-content` | Marketplace | Bearer JWT | Get featured persona items |
 | GET | `/marketplace/featured-servers` | Marketplace | Bearer JWT | Get featured servers |
 | GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Bearer JWT | Get structured server experience details |
@@ -281,6 +283,17 @@ Get item details by id
 | Parameters | `alias` (path, required)<br>`itemId` (path, required)<br>`fresh` (query) |
 | Request body | - |
 | Responses | `200` OK `Item`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
+
+### GET /marketplace/dev-comparison
+
+Compare development and staging marketplace offers against production
+
+| Property | Value |
+| --- | --- |
+| Authentication | Bearer JWT |
+| Parameters | `kind` (query)<br>`environment` (query)<br>`creator` (query)<br>`contentType` (query)<br>`page` (query)<br>`pageSize` (query)<br>`skip` (query)<br>`limit` (query) |
+| Request body | - |
+| Responses | `200` Last complete comparison; optional pagination follows the existing items/meta contract. `DevComparisonResponse`<br>`304` ETag unchanged.<br>`400` Invalid query parameters.<br>`401` Authentication required.<br>`503` The initial complete comparison is not yet available. Watcher progress is available in health. |
 
 ### GET /marketplace/featured-content
 

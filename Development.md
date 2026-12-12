@@ -13,6 +13,7 @@
 | `npm run setup` | `node src/scripts/setup.js` |
 | `npm run start` | `node src/index.js` |
 | `npm run test` | `node src/scripts/run-node-tests.js` |
+| `npm run update` | `node src/scripts/update.js` |
 | `npm run wiki:generate` | `node .github/scripts/generate-wiki.js` |
 
 ## Tests
@@ -48,7 +49,8 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/sharedUpstreamBudget.test.js` | 1 | Project behavior |
 | `test/subscriptionWatcher.test.js` | 10 | Project behavior |
 | `test/titles.test.js` | 2 | Title alias resolution and title data behavior |
-| `test/versionUpdateService.test.js` | 7 | Project behavior |
+| `test/update.test.js` | 1 | Project behavior |
+| `test/versionUpdateService.test.js` | 9 | Project behavior |
 | `test/watcherRun.test.js` | 2 | Project behavior |
 | `test/webhookTarget.test.js` | 9 | Webhook URL safety and target validation |
 

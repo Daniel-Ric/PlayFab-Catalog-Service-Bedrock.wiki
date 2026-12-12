@@ -167,6 +167,7 @@
 - `src/docs/paths/marketplace.compare.yaml`
 - `src/docs/paths/marketplace.creator-pages.yaml`
 - `src/docs/paths/marketplace.details.yaml`
+- `src/docs/paths/marketplace.dev-comparison.yaml`
 - `src/docs/paths/marketplace.featured-persona.yaml`
 - `src/docs/paths/marketplace.featured-servers.yaml`
 - `src/docs/paths/marketplace.free.yaml`
@@ -193,6 +194,7 @@
 - `src/docs/schemas/AdvancedSearchResponse.yaml`
 - `src/docs/schemas/CatalogCoverage.yaml`
 - `src/docs/schemas/Creator.yml`
+- `src/docs/schemas/DevComparison.yaml`
 - `src/docs/schemas/Error.yml`
 - `src/docs/schemas/FeaturedPersona.yml`
 - `src/docs/schemas/FeaturedServer.yml`
@@ -237,6 +239,7 @@
 - `test/sharedUpstreamBudget.test.js`
 - `test/subscriptionWatcher.test.js`
 - `test/titles.test.js`
+- `test/update.test.js`
 - `test/versionUpdateService.test.js`
 - `test/watcherRun.test.js`
 - `test/webhookTarget.test.js`

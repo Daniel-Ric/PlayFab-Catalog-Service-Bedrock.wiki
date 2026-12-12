@@ -14,6 +14,9 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `AdvancedSearchResponse` | object | - | `coverage`, `items`, `meta`, `facets` |
 | `CatalogCoverage` | object | - | `status`, `reason`, `total`, `totalIsExact`, `snapshotId`, `updatedAt` |
 | `Creator` | object | `creatorName`, `displayName`, `imageUrl` | `creatorName`, `displayName`, `imageUrl` |
+| `DevComparisonItem` | object | `offerId`, `kind`, `prodNames`, `devNames`, `prod`, `dev` | `offerId`, `environment`, `kind`, `creatorName`, `firstObservedAt`, `lastChangedAt`, `prodNames`, `stageNames`, `devNames`, `prod`, `stage`, `dev` |
+| `DevComparisonResponse` | object | `comparedAt`, `complete`, `stale`, `total`, `items`, `summary` | `comparedAt`, `complete`, `stale`, `refreshing`, `prodTitleId`, `stageTitleId`, `devTitleId`, `total`, `lastFindingAt`, `recentFindings`, `summary`, `items`, `meta` |
+| `DevComparisonVariant` | object | - | `id`, `offerId`, `title`, `contentType`, `creatorName`, `description`, `thumbnail`, `price`, `sourceNamespace`, `creationDate`, `lastModifiedDate`, `startDate` |
 | `Error` | object | `error` | `error` |
 | `FeaturedPersona` | object | - | - |
 | `FeaturedPersonaCategories` | object | `categories` | `categories` |
@@ -41,8 +44,8 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `PriceAmount` | object | `currencyId`, `amount` | `currencyId`, `amount` |
 | `Sale` | object | `id`, `items` | `id`, `catalogVersion`, `title`, `description`, `startDate`, `endDate`, `discountPercent`, `virtualCurrencyPrices`, `realCurrencyPrices`, `tags`, `platforms`, `items` |
 | `SaleEvent` | object | - | `ts`, `stores`, `count`, `totalItems`, `itemsPerCreator`, `sales`, `items`, `changes` |
-| `SaleItem` | object | `id`, `prices` | `id`, `prices`, `catalogVersion`, `customData`, `contentType`, `title`, `description`, `tags`, `platforms`, `keywords`, `images`, `virtualCurrencyPrices`, `realCurrencyPrices`, `rawItem` |
-| `SalesOverview` | object | `totalItems`, `itemsPerCreator`, `sales` | `totalItems`, `itemsPerCreator`, `sales` |
+| `SaleItem` | object | `id`, `prices` | `availability`, `id`, `prices`, `catalogVersion`, `customData`, `contentType`, `title`, `description`, `tags`, `platforms`, `keywords`, `images`, `virtualCurrencyPrices`, `realCurrencyPrices`, `rawItem` |
+| `SalesOverview` | object | `totalItems`, `itemsPerCreator`, `sales` | `unavailableItemIds`, `totalItems`, `itemsPerCreator`, `sales` |
 | `Title` | object | `alias`, `id` | `alias`, `id`, `notes` |
 | `Webhook` | object | `id`, `url`, `events`, `active`, `vendor` | `id`, `url`, `events`, `secret`, `active`, `vendor`, `filters`, `createdAt`, `updatedAt` |
 | `WebhookRegistration` | object | `url` | `url`, `events`, `secret`, `vendor`, `active`, `filters` |

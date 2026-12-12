@@ -40,9 +40,9 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Services | `src/services` | 33 |
 | Middleware | `src/middleware` | 4 |
 | Utilities | `src/utils` | 22 |
-| OpenAPI path files | `src/docs/paths` | 33 |
-| OpenAPI schema files | `src/docs/schemas` | 18 |
-| Tests | `test` | 30 |
+| OpenAPI path files | `src/docs/paths` | 34 |
+| OpenAPI schema files | `src/docs/schemas` | 19 |
+| Tests | `test` | 31 |
 
 ## API Groups
 
@@ -53,7 +53,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 35 | `GET`, `POST` | 5 public |
+| Marketplace | 36 | `GET`, `POST` | 5 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -73,6 +73,7 @@ This wiki documents the PlayFab Catalog Service Bedrock repository from the curr
 | GET | `/marketplace/coverage` | Marketplace | Persistent catalog import progress and last error | Public |
 | GET | `/marketplace/creator-pages/{alias}` | Marketplace | Get creator pages | BearerAuth |
 | GET | `/marketplace/details/{alias}/{itemId}` | Marketplace | Get item details by id | BearerAuth |
+| GET | `/marketplace/dev-comparison` | Marketplace | Compare development and staging marketplace offers against production | BearerAuth |
 | GET | `/marketplace/featured-content` | Marketplace | Get featured persona items | BearerAuth |
 | GET | `/marketplace/featured-servers` | Marketplace | Get featured servers | BearerAuth |
 | GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Get structured server experience details | BearerAuth |
