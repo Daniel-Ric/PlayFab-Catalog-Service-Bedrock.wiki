@@ -19,7 +19,7 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Bearer JWT | Get statistics for a creator |
 | GET | `/marketplace/all/{alias}` | Marketplace | Bearer JWT | Get all marketplace items |
 | GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item availability and store matrix |
-| GET | `/marketplace/browse` | Marketplace | Public | Browse a complete persistent catalog snapshot |
+| GET | `/marketplace/browse` | Marketplace | Public | Browse public cards from the local production catalog |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Bearer JWT | Compare items of a creator across titles |
 | GET | `/marketplace/coverage` | Marketplace | Public | Persistent catalog import progress and last error |
 | GET | `/marketplace/creator-pages/{alias}` | Marketplace | Bearer JWT | Get creator pages |
@@ -30,11 +30,11 @@ The API uses JWT bearer authentication for protected routes. `POST /login` valid
 | GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Bearer JWT | Get structured server experience details |
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
-| GET | `/marketplace/home` | Marketplace | Public | Bounded discovery blocks from the local catalog index |
-| GET | `/marketplace/index-stats` | Marketplace | Public | Separate offer, persona, raw and archive counts |
+| GET | `/marketplace/home` | Marketplace | Public | Get discovery blocks from the local production catalog |
+| GET | `/marketplace/index-stats` | Marketplace | Public | Get catalog counts by scope and category |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
-| GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |
+| GET | `/marketplace/mc-token` | Marketplace | Bearer JWT | Get MC token |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Bearer JWT | Get popular items |
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |

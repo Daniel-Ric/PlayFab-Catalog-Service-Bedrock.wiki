@@ -96,6 +96,7 @@
 - `src/services/itemWatcher.js`
 - `src/services/marketplaceSearchService.js`
 - `src/services/marketplaceService.js`
+- `src/services/packType.js`
 - `src/services/playfabUpstreamGuard.js`
 - `src/services/priceWatcher.js`
 - `src/services/salesWatcher.js`
@@ -119,6 +120,8 @@
 
 - `src/utils/availableCatalogItems.js`
 - `src/utils/cacheKey.js`
+- `src/utils/catalogImages.js`
+- `src/utils/catalogPrices.js`
 - `src/utils/catalogSanitizer.js`
 - `src/utils/corsOrigins.js`
 - `src/utils/creators.js`
@@ -194,6 +197,7 @@
 - `src/docs/schemas/AdvancedSearchResponse.yaml`
 - `src/docs/schemas/CatalogCoverage.yaml`
 - `src/docs/schemas/Creator.yml`
+- `src/docs/schemas/CreatorStats.yaml`
 - `src/docs/schemas/DevComparison.yaml`
 - `src/docs/schemas/Error.yml`
 - `src/docs/schemas/FeaturedPersona.yml`

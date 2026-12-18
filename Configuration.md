@@ -44,7 +44,7 @@ Configuration is driven by environment variables. The table below is discovered 
 | `DATA_CACHE_DERIVED_MAX_BYTES` | `src/config/cache.js` |
 | `DATA_CACHE_MAX` | `src/config/cache.js` |
 | `DATA_CACHE_MAX_BYTES` | `src/config/cache.js` |
-| `DATA_TTL_MS` | `src/config/cache.js`<br>`src/controllers/marketplace/availabilityController.js`<br>`src/services/availabilityService.js` |
+| `DATA_TTL_MS` | `src/config/cache.js`<br>`src/services/availabilityService.js` |
 | `DEFAULT_ALIAS` | `src/controllers/healthController.js`<br>`src/controllers/marketplace/featuredPersonaController.js`<br>`src/controllers/marketplace/featuredServersController.js`<br>`src/controllers/marketplace/mcTokenController.js`<br>`src/services/creatorRegistryService.js`<br>`src/services/featuredContentWatcher.js`<br>`src/services/itemWatcher.js`<br>`src/services/marketplaceService.js`<br>`src/services/priceWatcher.js`<br>`src/services/salesWatcher.js`<br>`src/services/subscriptionWatcher.js`<br>`src/services/trendingWatcher.js` |
 | `DETAILS_TTL_MS` | `src/controllers/marketplace/detailsController.js` |
 | `DEV_COMPARISON_INTERVAL_MS` | `src/services/devComparisonService.js` |

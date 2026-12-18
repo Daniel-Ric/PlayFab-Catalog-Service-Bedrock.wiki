@@ -14,6 +14,8 @@ OpenAPI component schemas are loaded from `src/docs/schemas` and merged into the
 | `AdvancedSearchResponse` | object | - | `coverage`, `items`, `meta`, `facets` |
 | `CatalogCoverage` | object | - | `status`, `reason`, `total`, `totalIsExact`, `snapshotId`, `updatedAt` |
 | `Creator` | object | `creatorName`, `displayName`, `imageUrl` | `creatorName`, `displayName`, `imageUrl` |
+| `CreatorStarCounts` | object | `1`, `2`, `3`, `4`, `5` | `1`, `2`, `3`, `4`, `5` |
+| `CreatorStats` | object | - | `avgRating`, `ratingStats`, `ratingsDistribution`, `ratingsDistributionPerYear`, `ratingsDistributionPerYearMonthly` |
 | `DevComparisonItem` | object | `offerId`, `kind`, `prodNames`, `devNames`, `prod`, `dev` | `offerId`, `environment`, `kind`, `creatorName`, `firstObservedAt`, `lastChangedAt`, `prodNames`, `stageNames`, `devNames`, `prod`, `stage`, `dev` |
 | `DevComparisonResponse` | object | `comparedAt`, `complete`, `stale`, `total`, `items`, `summary` | `comparedAt`, `complete`, `stale`, `refreshing`, `prodTitleId`, `stageTitleId`, `devTitleId`, `total`, `lastFindingAt`, `recentFindings`, `summary`, `items`, `meta` |
 | `DevComparisonVariant` | object | - | `id`, `offerId`, `title`, `contentType`, `creatorName`, `description`, `thumbnail`, `price`, `sourceNamespace`, `creationDate`, `lastModifiedDate`, `startDate` |

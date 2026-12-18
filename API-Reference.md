@@ -17,7 +17,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Get statistics for a creator | BearerAuth |
 | GET | `/marketplace/all/{alias}` | Marketplace | Get all marketplace items | BearerAuth |
 | GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Get item availability and store matrix | BearerAuth |
-| GET | `/marketplace/browse` | Marketplace | Browse a complete persistent catalog snapshot | Public |
+| GET | `/marketplace/browse` | Marketplace | Browse public cards from the local production catalog | Public |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Compare items of a creator across titles | BearerAuth |
 | GET | `/marketplace/coverage` | Marketplace | Persistent catalog import progress and last error | Public |
 | GET | `/marketplace/creator-pages/{alias}` | Marketplace | Get creator pages | BearerAuth |
@@ -28,11 +28,11 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Get structured server experience details | BearerAuth |
 | GET | `/marketplace/free/{alias}` | Marketplace | Get free items | BearerAuth |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Get item by friendly id | BearerAuth |
-| GET | `/marketplace/home` | Marketplace | Bounded discovery blocks from the local catalog index | Public |
-| GET | `/marketplace/index-stats` | Marketplace | Separate offer, persona, raw and archive counts | Public |
+| GET | `/marketplace/home` | Marketplace | Get discovery blocks from the local production catalog | Public |
+| GET | `/marketplace/index-stats` | Marketplace | Get catalog counts by scope and category | Public |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Get latest marketplace items | BearerAuth |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Get Marketplace Pass items | BearerAuth |
-| GET | `/marketplace/mc-token` | Marketplace | Get MC token | Public |
+| GET | `/marketplace/mc-token` | Marketplace | Get MC token | BearerAuth |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Get popular items | BearerAuth |
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Get Realms Plus items | BearerAuth |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Get recommended items | BearerAuth |
@@ -71,7 +71,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | Creators | 1 | `GET` | Protected |
 | Events | 1 | `GET` | Protected |
 | Health | 2 | `GET` | Protected |
-| Marketplace | 36 | `GET`, `POST` | 5 public |
+| Marketplace | 36 | `GET`, `POST` | 4 public |
 | Session | 1 | `GET` | Protected |
 | Titles | 3 | `DELETE`, `GET`, `POST` | Protected |
 
@@ -86,7 +86,7 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/{creatorName}/stats` | Marketplace | Bearer JWT | Get statistics for a creator |
 | GET | `/marketplace/all/{alias}` | Marketplace | Bearer JWT | Get all marketplace items |
 | GET | `/marketplace/availability/{alias}/{itemId}` | Marketplace | Bearer JWT | Get item availability and store matrix |
-| GET | `/marketplace/browse` | Marketplace | Public | Browse a complete persistent catalog snapshot |
+| GET | `/marketplace/browse` | Marketplace | Public | Browse public cards from the local production catalog |
 | GET | `/marketplace/compare/{creatorName}` | Marketplace | Bearer JWT | Compare items of a creator across titles |
 | GET | `/marketplace/coverage` | Marketplace | Public | Persistent catalog import progress and last error |
 | GET | `/marketplace/creator-pages/{alias}` | Marketplace | Bearer JWT | Get creator pages |
@@ -97,11 +97,11 @@ This reference is built from `src/docs/openapi-base.yaml` and all files in `src/
 | GET | `/marketplace/featured-servers/{experienceId}` | Marketplace | Bearer JWT | Get structured server experience details |
 | GET | `/marketplace/free/{alias}` | Marketplace | Bearer JWT | Get free items |
 | GET | `/marketplace/friendly/{alias}/{friendlyId}` | Marketplace | Bearer JWT | Get item by friendly id |
-| GET | `/marketplace/home` | Marketplace | Public | Bounded discovery blocks from the local catalog index |
-| GET | `/marketplace/index-stats` | Marketplace | Public | Separate offer, persona, raw and archive counts |
+| GET | `/marketplace/home` | Marketplace | Public | Get discovery blocks from the local production catalog |
+| GET | `/marketplace/index-stats` | Marketplace | Public | Get catalog counts by scope and category |
 | GET | `/marketplace/latest/{alias}` | Marketplace | Bearer JWT | Get latest marketplace items |
 | GET | `/marketplace/marketplace-pass/{alias}` | Marketplace | Bearer JWT | Get Marketplace Pass items |
-| GET | `/marketplace/mc-token` | Marketplace | Public | Get MC token |
+| GET | `/marketplace/mc-token` | Marketplace | Bearer JWT | Get MC token |
 | GET | `/marketplace/popular/{alias}` | Marketplace | Bearer JWT | Get popular items |
 | GET | `/marketplace/realms-plus/{alias}` | Marketplace | Bearer JWT | Get Realms Plus items |
 | GET | `/marketplace/recommendations/{itemId}` | Marketplace | Bearer JWT | Get recommended items |
@@ -205,7 +205,7 @@ Get statistics for a creator
 | Authentication | Bearer JWT |
 | Parameters | `creatorName` (path, required)<br>`latestLimit` (query)<br>`topRatedLimit` (query)<br>`months` (query)<br>`includeLists` (query) |
 | Request body | - |
-| Responses | `200` OK `object`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
+| Responses | `200` OK `CreatorStats`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
 ### GET /marketplace/all/{alias}
 
@@ -231,14 +231,14 @@ Get item availability and store matrix
 
 ### GET /marketplace/browse
 
-Browse a complete persistent catalog snapshot
+Browse public cards from the local production catalog
 
 | Property | Value |
 | --- | --- |
 | Authentication | Public |
-| Parameters | `limit` (query)<br>`cursor` (query)<br>`scope` (query)<br>`category` (query)<br>`creator` (query)<br>`q` (query)<br>`pieceType` (query)<br>`excludePieceTypes` (query) |
+| Parameters | `limit` (query)<br>`cursor` (query)<br>`scope` (query)<br>`archived` (query)<br>`category` (query)<br>`packType` (query)<br>`contentTypes` (query)<br>`creator` (query)<br>`creatorId` (query)<br>`q` (query)<br>`tag` (query)<br>`tagsAll` (query)<br>`platform` (query)<br>`pieceType` (query)<br>`excludePieceTypes` (query)<br>`free` (query)<br>`purchasable` (query)<br>`minPrice` (query)<br>`maxPrice` (query)<br>`minRating` (query)<br>`maxRating` (query)<br>`minRatingCount` (query)<br>`startDateFrom` (query)<br>`startDateTo` (query)<br>`creationDateFrom` (query)<br>`creationDateTo` (query)<br>`lastModifiedDateFrom` (query)<br>`lastModifiedDateTo` (query)<br>`sort` (query)<br>`dir` (query) |
 | Request body | - |
-| Responses | `200` Items, pagination, and explicit snapshot coverage<br>`400` Invalid query or cursor<br>`409` Snapshot changed |
+| Responses | `200` Items, pagination, and explicit snapshot coverage<br>`400` Invalid filter value or cursor that is malformed or belongs to a different query<br>`409` The cursor's snapshot has expired. Restart pagination without the cursor. |
 
 ### GET /marketplace/compare/{creatorName}
 
@@ -280,9 +280,9 @@ Get item details by id
 | Property | Value |
 | --- | --- |
 | Authentication | Bearer JWT |
-| Parameters | `alias` (path, required)<br>`itemId` (path, required)<br>`fresh` (query) |
+| Parameters | `alias` (path, required)<br>`itemId` (path, required)<br>`expand` (query)<br>`fresh` (query) |
 | Request body | - |
-| Responses | `200` OK `Item`<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
+| Responses | `200` OK `Item`<br>`304` Not modified (If-None-Match matches ETag).<br>`400` Bad request `Error`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`404` Not found `Error`<br>`500` Server error `Error` |
 
 ### GET /marketplace/dev-comparison
 
@@ -352,18 +352,18 @@ Get item by friendly id
 
 ### GET /marketplace/home
 
-Bounded discovery blocks from the local catalog index
+Get discovery blocks from the local production catalog
 
 | Property | Value |
 | --- | --- |
 | Authentication | Public |
-| Parameters | - |
+| Parameters | `creator` (query) |
 | Request body | - |
-| Responses | `200` At most 12 cards in each of six blocks plus coverage |
+| Responses | `200` At most 12 cards in each of six blocks plus coverage<br>`400` Creator name exceeds the normalized length limit |
 
 ### GET /marketplace/index-stats
 
-Separate offer, persona, raw and archive counts
+Get catalog counts by scope and category
 
 | Property | Value |
 | --- | --- |
@@ -400,7 +400,7 @@ Get MC token
 
 | Property | Value |
 | --- | --- |
-| Authentication | Public |
+| Authentication | Bearer JWT |
 | Parameters | - |
 | Request body | - |
 | Responses | `200` OK `object`<br>`401` Unauthorized `Error`<br>`403` Forbidden `Error`<br>`500` Server error `Error` |
