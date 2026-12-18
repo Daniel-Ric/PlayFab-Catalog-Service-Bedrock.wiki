@@ -38,7 +38,7 @@ The test files under `test` cover marketplace token and filter utilities, event 
 | `test/itemWatcher.test.js` | 23 | Item watcher change classification |
 | `test/marketplaceFilters.test.js` | 26 | Advanced marketplace filter building |
 | `test/marketplaceSearchService.test.js` | 10 | Project behavior |
-| `test/notificationReliability.test.js` | 13 | Project behavior |
+| `test/notificationReliability.test.js` | 14 | Project behavior |
 | `test/pagination.test.js` | 3 | Project behavior |
 | `test/playfabSession.test.js` | 7 | Project behavior |
 | `test/playfabUpstreamGuard.test.js` | 3 | Project behavior |
@@ -82,14 +82,14 @@ Generated files are written to `build/wiki`. The GitHub Action publishes that di
 | `dotenv` | `^18.0.10` |
 | `express` | `^5.3.0` |
 | `express-openapi-validator` | `^5.5.8` |
-| `express-rate-limit` | `^8.7.5` |
+| `express-rate-limit` | `^8.7.6` |
 | `express-validator` | `^7.2.1` |
 | `fast-json-stable-stringify` | `^2.1.0` |
-| `helmet` | `^8.3.0` |
-| `inquirer` | `^14.3.2` |
-| `js-yaml` | `^4.3.2` |
+| `helmet` | `^9.0.0` |
+| `inquirer` | `^15.0.0` |
+| `js-yaml` | `^5.6.0` |
 | `jsonwebtoken` | `^9.0.2` |
-| `lru-cache` | `^11.5.4` |
+| `lru-cache` | `^11.6.0` |
 | `node-cache` | `^5.1.2` |
 | `prompts` | `^2.4.2` |
 | `swagger-ui-express` | `^5.0.1` |
